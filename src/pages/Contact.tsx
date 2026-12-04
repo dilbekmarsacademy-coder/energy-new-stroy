@@ -31,8 +31,8 @@ export default function Contact() {
               ))}
             </ul>
             <div className="mt-8 border-t border-line pt-6">
-              <p className="t-label text-[10px] text-muted">{t('contact.hours')}</p>
-              <p className="t-mono mt-2 text-[14px]">{t('contact.hoursValue')}</p>
+              <p className="t-label text-[13px] text-muted">{t('contact.hours')}</p>
+              <p className="t-mono mt-2 text-[16px]">{t('contact.hoursValue')}</p>
             </div>
           </div>
           {/* Stilizatsiyalangan qorong'u xarita (statik placeholder) */}
@@ -59,8 +59,8 @@ export default function Contact() {
             </svg>
             <span className="absolute top-1/2 left-[55.5%] h-10 w-10 -translate-x-1/2 -translate-y-1/2 animate-[pulse-ring_2.4s_ease-out_infinite] rounded-full border border-amber/60" aria-hidden="true" />
             <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between border-t border-line bg-[rgb(var(--bg-rgb)/0.85)] px-4 py-3">
-              <span className="t-label text-[10px] text-text">{t('contact.mapPin')}</span>
-              <span className="t-mono text-[10px] text-muted">41.3° N · 69.2° E · TODO_REPLACE</span>
+              <span className="t-label text-[13px] text-text">{t('contact.mapPin')}</span>
+              <span className="t-mono text-[13px] text-muted">41.3° N · 69.2° E · TODO_REPLACE</span>
             </figcaption>
           </figure>
         </div>

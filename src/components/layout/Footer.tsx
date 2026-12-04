@@ -35,7 +35,7 @@ export function Footer() {
             </div>
           </div>
           <div className="col-span-6 md:col-span-4 lg:col-span-2 lg:col-start-7">
-            <p className="t-label mb-4 text-[10px] text-muted">{t('footer.navigation')}</p>
+            <p className="t-label mb-4 text-[13px] text-muted">{t('footer.navigation')}</p>
             <ul className="space-y-2.5">
               {nav.map((n) => (
                 <li key={n.to}>
@@ -47,7 +47,7 @@ export function Footer() {
             </ul>
           </div>
           <div className="col-span-6 md:col-span-4 lg:col-span-2">
-            <p className="t-label mb-4 text-[10px] text-muted">{t('nav.catalog')}</p>
+            <p className="t-label mb-4 text-[13px] text-muted">{t('nav.catalog')}</p>
             <ul className="space-y-2.5">
               {categories.map((c) => (
                 <li key={c.slug}>
@@ -59,14 +59,14 @@ export function Footer() {
             </ul>
           </div>
           <div className="col-span-12 md:col-span-4 lg:col-span-2">
-            <p className="t-label mb-4 text-[10px] text-muted">{t('footer.contacts')}</p>
-            <ul className="space-y-3 text-[14px] text-text/90">
+            <p className="t-label mb-4 text-[13px] text-muted">{t('footer.contacts')}</p>
+            <ul className="space-y-3 text-[16px] text-text/90">
               <li className="flex gap-2.5"><Icon name="pin" size={16} className="mt-1 shrink-0 text-muted" />{t('footer.address')}</li>
               <li className="flex gap-2.5"><Icon name="phone" size={16} className="mt-1 shrink-0 text-muted" />{t('footer.phone')}</li>
               <li className="flex gap-2.5"><Icon name="mail" size={16} className="mt-1 shrink-0 text-muted" />{t('footer.email')}</li>
               <li className="flex gap-2.5"><Icon name="clock" size={16} className="mt-1 shrink-0 text-muted" />{t('footer.hours')}</li>
             </ul>
-            <p className="t-label mt-6 mb-3 text-[10px] text-muted">{t('footer.social')}</p>
+            <p className="t-label mt-6 mb-3 text-[13px] text-muted">{t('footer.social')}</p>
             <ul className="flex gap-2">
               {social.map((s) => (
                 <li key={s.icon}>
@@ -84,11 +84,11 @@ export function Footer() {
           Energy New Stroy
         </p>
 
-        <div className="mt-10 flex flex-col gap-4 border-t border-line pt-6 text-[13px] text-muted md:flex-row md:items-center md:justify-between">
+        <div className="mt-10 flex flex-col gap-4 border-t border-line pt-6 text-[15px] text-muted md:flex-row md:items-center md:justify-between">
           <p>
             © {new Date().getFullYear()} {t('meta.legalName')}. {t('footer.rights')}
           </p>
-          <button type="button" onClick={() => scrollToTop(false)} className="t-label inline-flex items-center gap-2 text-[10.5px] hover:text-amber">
+          <button type="button" onClick={() => scrollToTop(false)} className="t-label inline-flex items-center gap-2 text-[13px] hover:text-amber">
             {t('footer.toTop')} <Icon name="arrowDown" size={14} className="rotate-180" />
           </button>
         </div>

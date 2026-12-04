@@ -15,11 +15,11 @@ export function StatsStrip() {
         <dl className="mt-10 grid grid-cols-2 border-t border-l border-line lg:grid-cols-4">
           {companyStats.map((s, i) => (
             <Reveal key={s.key} delay={i * 0.08} className="relative border-r border-b border-line p-6 md:p-8">
-              <dt className="t-label text-[10.5px] text-muted">{t(`home.stats.${s.key}`)}</dt>
+              <dt className="t-label text-[13px] text-muted">{t(`home.stats.${s.key}`)}</dt>
               <dd className="mt-6">
                 <CountUp value={s.value} suffix={s.suffix} className={typeof s.value === 'number' ? 'font-display text-[clamp(48px,6vw,88px)] leading-none font-semibold' : 't-mono text-[clamp(14px,1.4vw,18px)] text-amber/80'} />
               </dd>
-              <span className="t-mono absolute top-6 right-6 text-[10px] text-faint" aria-hidden="true">
+              <span className="t-mono absolute top-6 right-6 text-[13px] text-faint" aria-hidden="true">
                 0{i + 1}
               </span>
             </Reveal>

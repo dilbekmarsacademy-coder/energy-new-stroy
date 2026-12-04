@@ -19,12 +19,11 @@ interface UIState {
   setTheme: (t: Theme) => void
 }
 
-const firstVisit = typeof sessionStorage !== 'undefined' && !sessionStorage.getItem('ens-preloaded')
 
 export const useUI = create<UIState>()((set) => ({
   menuOpen: false,
   setMenu: (menuOpen) => set({ menuOpen }),
-  preloaderDone: !firstVisit,
+  preloaderDone: true, // preloader o'chirilgan: kontent darhol ko'rinadi
   setPreloaderDone: () => {
     try {
       sessionStorage.setItem('ens-preloaded', '1')

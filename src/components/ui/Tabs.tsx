@@ -53,13 +53,13 @@ export function Tabs<T extends string>({
             onKeyDown={(e) => onKey(e, i)}
             onClick={() => onChange(it.value)}
             className={clsx(
-              't-label relative shrink-0 px-4 py-3.5 transition-colors duration-300',
-              active ? 'text-text' : 'text-muted hover:text-text',
+              'relative shrink-0 px-4 py-3.5 text-[16px] font-medium transition-colors duration-300',
+              active ? 'font-semibold text-accent' : 'text-muted hover:text-text',
             )}
           >
             {it.label}
-            {it.count != null && <span className="ml-2 text-[10px] text-muted">{String(it.count).padStart(2, '0')}</span>}
-            {active && <motion.span layoutId={layoutId} className="absolute inset-x-2 -bottom-px h-px bg-accent" transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }} />}
+            {it.count != null && <span className="ml-1.5 text-[14px] text-subtle tabular-nums">({it.count})</span>}
+            {active && <motion.span layoutId={layoutId} className="absolute inset-x-2 -bottom-px h-[3px] bg-accent" transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }} />}
           </button>
         )
       })}

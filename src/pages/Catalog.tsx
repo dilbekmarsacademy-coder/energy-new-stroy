@@ -8,7 +8,7 @@ import { products } from '@/data/products'
 import { categories, voltageClasses } from '@/data/categories'
 import { REGIONS, regionMatches } from '@/lib/filters'
 import { matches } from '@/lib/search'
-import { fmtKg, fmtM } from '@/lib/format'
+import { fmtKg, fmtNum } from '@/lib/format'
 import { useLang } from '@/hooks/useLang'
 import { Seo } from '@/components/layout/Seo'
 import { PageHeader } from '@/components/layout/PageHeader'
@@ -26,8 +26,8 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
       aria-pressed={active}
       onClick={onClick}
       className={clsx(
-        't-mono h-8 rounded-[2px] border px-2.5 text-[11.5px] transition-colors',
-        active ? 'border-accent bg-[rgba(47,140,255,0.1)] text-text' : 'border-line text-muted hover:border-line-strong hover:text-text',
+        'h-11 min-w-11 rounded-[4px] border px-3.5 text-[15px] font-medium transition-colors',
+        active ? 'border-accent bg-accent text-bg' : 'border-line-strong bg-surface text-text hover:border-accent hover:text-accent',
       )}
     >
       {children}
@@ -53,6 +53,7 @@ export default function Catalog() {
   const h = useMemo<[number, number]>(() => [hmin, hmax], [hmin, hmax])
   const m = useMemo<[number, number]>(() => [mmin, mmax], [mmin, mmax])
   const view = (sp.get('view') as 'grid' | 'list') ?? 'grid'
+  const sort = sp.get('sort') ?? ''
 
   const update = (patch: Record<string, string | number | null>) => {
     const n = new URLSearchParams(sp)
@@ -66,7 +67,7 @@ export default function Catalog() {
 
   const inCat = useMemo(() => (cat ? products.filter((p) => p.category === cat) : products), [cat])
   const typeOptions = useMemo(() => Array.from(new Set(inCat.map((p) => p.type))), [inCat])
-  const isLep = cat === 'lep-tayanchlari' || (!cat && (v || c))
+  const isLep = cat === 'lep-tayanchlari'
   const list = useMemo(
     () =>
       inCat.filter(
@@ -82,22 +83,33 @@ export default function Catalog() {
       ),
     [inCat, q, v, c, type, ice, wind, h, m, t],
   )
+  const sorted = useMemo(() => {
+    const num = (x: number | null | undefined, dir: 1 | -1) => (x == null ? Infinity : x * dir)
+    const by: Record<string, (a: (typeof list)[number], b: (typeof list)[number]) => number> = {
+      hAsc: (a, b) => num(a.heightH, 1) - num(b.heightH, 1),
+      hDesc: (a, b) => num(a.heightH, -1) - num(b.heightH, -1),
+      mAsc: (a, b) => num(a.massWithZincKg, 1) - num(b.massWithZincKg, 1),
+      mDesc: (a, b) => num(a.massWithZincKg, -1) - num(b.massWithZincKg, -1),
+      vAsc: (a, b) => num(a.voltageClass, 1) - num(b.voltageClass, 1),
+    }
+    return by[sort] ? [...list].sort(by[sort]) : list
+  }, [list, sort])
   const activeCount = [q, v, c, type, ice, wind, sp.get('hmin'), sp.get('hmax'), sp.get('mmin'), sp.get('mmax')].filter(Boolean).length
 
   const filters = (
     <div className="flex flex-col gap-7">
       <div>
-        <label htmlFor="cat-search" className="t-label mb-2.5 block text-[10px] text-muted">
+        <label htmlFor="cat-search" className="mb-2.5 block text-[16px] font-semibold text-text">
           {t('catalog.search')}
         </label>
         <div className="relative">
-          <Icon name="search" size={16} className="pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-muted" />
-          <input id="cat-search" type="search" value={q} onChange={(e) => update({ q: e.target.value })} placeholder={t('catalog.searchPh')} className="field pl-10 text-[14px]" />
+          <Icon name="search" size={18} className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted" />
+          <input id="cat-search" type="search" value={q} onChange={(e) => update({ q: e.target.value })} placeholder={t('catalog.searchPh')} className="field h-12 pl-11 text-[16px]" />
         </div>
       </div>
       {(isLep || !cat) && (
         <fieldset>
-          <legend className="t-label mb-2.5 text-[10px] text-muted">{t('home.configurator.voltage')}</legend>
+          <legend className="mb-2.5 text-[16px] font-semibold text-text">{t('home.configurator.voltage')}</legend>
           <div className="flex flex-wrap gap-1.5">
             {voltageClasses.map((x) => (
               <Chip key={x} active={v === x} onClick={() => update({ v: v === x ? null : x })}>
@@ -107,9 +119,9 @@ export default function Catalog() {
           </div>
         </fieldset>
       )}
-      {(isLep || !cat) && (
+      {isLep && (
         <fieldset>
-          <legend className="t-label mb-2.5 text-[10px] text-muted">{t('home.configurator.circuits')}</legend>
+          <legend className="mb-2.5 text-[16px] font-semibold text-text">{t('home.configurator.circuits')}</legend>
           <div className="flex gap-1.5">
             {[1, 2].map((x) => (
               <Chip key={x} active={c === x} onClick={() => update({ c: c === x ? null : x })}>
@@ -119,8 +131,9 @@ export default function Catalog() {
           </div>
         </fieldset>
       )}
+      {cat && typeOptions.length > 1 && (
       <fieldset>
-        <legend className="t-label mb-2.5 text-[10px] text-muted">{t('home.configurator.type')}</legend>
+        <legend className="mb-2.5 text-[16px] font-semibold text-text">{t('home.configurator.type')}</legend>
         <div className="flex flex-wrap gap-1.5">
           {typeOptions.map((x) => (
             <Chip key={x} active={type === x} onClick={() => update({ t: type === x ? null : x })}>
@@ -129,10 +142,11 @@ export default function Catalog() {
           ))}
         </div>
       </fieldset>
-      {(isLep || !cat) && (
+      )}
+      {isLep && (
         <>
           <fieldset>
-            <legend className="t-label mb-2.5 text-[10px] text-muted">{t('spec.icingRegion')}</legend>
+            <legend className="mb-2.5 text-[16px] font-semibold text-text">{t('spec.icingRegion')}</legend>
             <div className="flex flex-wrap gap-1.5">
               {REGIONS.map((x) => (
                 <Chip key={x} active={ice === x} onClick={() => update({ ice: ice === x ? null : x })}>
@@ -142,7 +156,7 @@ export default function Catalog() {
             </div>
           </fieldset>
           <fieldset>
-            <legend className="t-label mb-2.5 text-[10px] text-muted">{t('spec.windRegion')}</legend>
+            <legend className="mb-2.5 text-[16px] font-semibold text-text">{t('spec.windRegion')}</legend>
             <div className="flex flex-wrap gap-1.5">
               {REGIONS.map((x) => (
                 <Chip key={x} active={wind === x} onClick={() => update({ wind: wind === x ? null : x })}>
@@ -153,13 +167,23 @@ export default function Catalog() {
           </fieldset>
         </>
       )}
-      <DualRange label={t('catalog.height')} min={H_RANGE[0]} max={H_RANGE[1]} step={0.5} value={h} onChange={([a, b]) => update({ hmin: a === H_RANGE[0] ? null : a, hmax: b === H_RANGE[1] ? null : b })} format={(n) => fmtM(n, lang)} />
+      <DualRange label={t('catalog.height')} min={H_RANGE[0]} max={H_RANGE[1]} step={0.5} value={h} onChange={([a, b]) => update({ hmin: a === H_RANGE[0] ? null : a, hmax: b === H_RANGE[1] ? null : b })} format={(n) => fmtNum(n, lang, n % 1 ? 1 : 0)} />
       <DualRange label={t('catalog.mass')} min={M_RANGE[0]} max={M_RANGE[1]} step={100} value={m} onChange={([a, b]) => update({ mmin: a === M_RANGE[0] ? null : a, mmax: b === M_RANGE[1] ? null : b })} format={(n) => fmtKg(n, lang)} />
       {activeCount > 0 && (
-        <Button variant="subtle" size="sm" iconLeft="close" onClick={reset}>
-          {t('common.reset')}
+        <Button variant="ghost" size="md" iconLeft="close" onClick={reset}>
+          {t('catalog.clearFilters')}
         </Button>
       )}
+      <Button
+        className="lg:hidden"
+        size="lg"
+        onClick={() => {
+          setFiltersOpen(false)
+          document.getElementById('catalog-results')?.scrollIntoView({ block: 'start' })
+        }}
+      >
+        {t('catalog.showResults', { count: list.length })}
+      </Button>
     </div>
   )
 
@@ -177,6 +201,7 @@ export default function Catalog() {
             ...categories.map((x) => ({ value: x.slug as string, label: t(`categories.${x.slug}.name`), count: products.filter((p) => p.category === x.slug).length })),
           ]}
           layoutId="cat-tabs"
+          className="flex-wrap"
         />
         <div className="mt-8 grid gap-8 lg:grid-cols-12">
           <aside className="lg:col-span-3" aria-label={t('catalog.filters')}>
@@ -185,27 +210,40 @@ export default function Catalog() {
               onClick={() => setFiltersOpen((o) => !o)}
               aria-expanded={filtersOpen}
               aria-controls="catalog-filters"
-              className="t-label flex w-full items-center justify-between rounded-[2px] border border-line px-4 py-3 text-[11px] lg:hidden"
+              className="flex h-14 w-full items-center justify-between rounded-[4px] border border-line-strong bg-surface px-4 text-[17px] font-semibold lg:hidden"
             >
               <span className="flex items-center gap-2">
-                <Icon name="filter" size={15} /> {filtersOpen ? t('catalog.hideFilters') : t('catalog.showFilters')}
+                <Icon name="filter" size={20} /> {filtersOpen ? t('catalog.hideFilters') : t('catalog.showFilters')}
                 {activeCount > 0 && <span className="text-amber">({activeCount})</span>}
               </span>
               <Icon name="arrowDown" size={15} className={clsx('transition-transform', filtersOpen && 'rotate-180')} />
             </button>
             <div id="catalog-filters" className={clsx('mt-4 lg:sticky lg:top-[calc(var(--header-h)+24px)] lg:mt-0 lg:block', filtersOpen ? 'block' : 'hidden')}>
-              <p className="t-label mb-5 hidden text-[10px] text-text lg:block">{t('catalog.filters')}</p>
+              <p className="mb-5 hidden text-[20px] font-semibold text-text lg:block">{t('catalog.filters')}</p>
               {filters}
             </div>
           </aside>
           <div className="lg:col-span-9">
-            <div className="mb-5 flex items-center justify-between gap-4">
-              <h2 className="t-label text-[10.5px] font-normal text-muted" aria-live="polite">
+            <div id="catalog-results" className="mb-5 flex scroll-mt-[calc(var(--header-h)+16px)] flex-wrap items-center justify-between gap-3">
+              <h2 className="text-[18px] font-semibold text-text" aria-live="polite">
                 {t('common.results', { count: list.length })}
               </h2>
-              <div className="flex items-center gap-1" role="group" aria-label={t('catalog.view')}>
-                <IconButton icon="grid" label={t('catalog.grid')} active={view === 'grid'} aria-pressed={view === 'grid'} onClick={() => update({ view: null })} size={36} />
-                <IconButton icon="list" label={t('catalog.list')} active={view === 'list'} aria-pressed={view === 'list'} onClick={() => update({ view: 'list' })} size={36} />
+              <div className="flex flex-wrap items-center gap-2">
+                <label className="flex items-center gap-2 text-[15px] text-muted">
+                  <span className="max-sm:sr-only">{t('catalog.sort')}:</span>
+                  <select value={sort} onChange={(e) => update({ sort: e.target.value || null })} className="field h-11 w-auto py-0 pr-8 text-[15px] text-text">
+                    <option value="">{t('catalog.sortDefault')}</option>
+                    <option value="hAsc">{t('catalog.sortHAsc')}</option>
+                    <option value="hDesc">{t('catalog.sortHDesc')}</option>
+                    <option value="mAsc">{t('catalog.sortMAsc')}</option>
+                    <option value="mDesc">{t('catalog.sortMDesc')}</option>
+                    <option value="vAsc">{t('catalog.sortVAsc')}</option>
+                  </select>
+                </label>
+                <div className="flex items-center gap-1" role="group" aria-label={t('catalog.view')}>
+                  <IconButton icon="grid" label={t('catalog.grid')} active={view === 'grid'} aria-pressed={view === 'grid'} onClick={() => update({ view: null })} size={44} />
+                  <IconButton icon="list" label={t('catalog.list')} active={view === 'list'} aria-pressed={view === 'list'} onClick={() => update({ view: 'list' })} size={44} />
+                </div>
               </div>
             </div>
             {list.length === 0 ? (
@@ -223,10 +261,10 @@ export default function Catalog() {
                 </Button>
               </div>
             ) : (
-              <motion.ul layout className={clsx('grid gap-4', view === 'grid' ? 'sm:grid-cols-2 xl:grid-cols-3' : 'grid-cols-1')}>
+              <motion.ul className={clsx('grid gap-4', view === 'grid' ? 'sm:grid-cols-2 xl:grid-cols-3' : 'grid-cols-1')}>
                 <AnimatePresence initial={false}>
-                  {list.map((p) => (
-                    <motion.li key={p.slug} layout initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }}>
+                  {sorted.map((p) => (
+                    <motion.li key={p.slug} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
                       <ProductCard product={p} view={view} />
                     </motion.li>
                   ))}

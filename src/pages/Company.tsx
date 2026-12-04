@@ -22,7 +22,7 @@ export default function Company() {
       <PageHeader label={t('company.label')} title={t('company.title')} />
       <div className="container-x">
         <Reveal className="grid gap-8 border-t border-line pt-12 lg:grid-cols-12">
-          <p className="t-label text-[10.5px] text-muted lg:col-span-3">ENERGY NEW STROY / {t('meta.legalName')}</p>
+          <p className="t-label text-[13px] text-muted lg:col-span-3">ENERGY NEW STROY / {t('meta.legalName')}</p>
           <p className="font-display text-[clamp(28px,3.4vw,56px)] leading-[1.02] font-medium text-text uppercase lg:col-span-9">{t('company.lead')}</p>
         </Reveal>
 
@@ -33,8 +33,8 @@ export default function Company() {
             return (
               <Reveal key={s} delay={i * 0.08} className="relative h-[360px] overflow-hidden rounded-[4px] border border-line bg-stage">
                 <ModelViewer product={p} mode="card" hovered label={p.marking} />
-                <span className="t-mono pointer-events-none absolute bottom-4 left-4 text-[11px] text-muted">{p.marking}</span>
-                <span className="t-mono pointer-events-none absolute top-4 left-4 text-[11px] text-accent">0{i + 1}</span>
+                <span className="t-mono pointer-events-none absolute bottom-4 left-4 text-[13px] text-muted">{p.marking}</span>
+                <span className="t-mono pointer-events-none absolute top-4 left-4 text-[13px] text-accent">0{i + 1}</span>
               </Reveal>
             )
           })}
@@ -46,7 +46,7 @@ export default function Company() {
           <dl className="mt-10 grid grid-cols-2 border-t border-l border-line lg:grid-cols-4">
             {caps.map((c, i) => (
               <Reveal key={i} delay={i * 0.06} className="border-r border-b border-line p-6 md:p-8">
-                <dt className="t-label text-[10.5px] text-muted">{c.v}</dt>
+                <dt className="t-label text-[13px] text-muted">{c.v}</dt>
                 <dd className={c.k === 'TODO_REPLACE' ? 't-mono mt-6 text-[15px] text-amber/80' : 'font-display mt-6 text-[clamp(36px,4vw,64px)] leading-none font-semibold'}>{c.k}</dd>
               </Reveal>
             ))}
@@ -62,7 +62,7 @@ export default function Company() {
               return (
                 <li key={c.slug} className="border-b border-line">
                   <Link to={to(`${paths.catalog}?cat=${c.slug}`)} className="group/dir grid grid-cols-[56px_1fr_auto] items-center gap-6 py-6 md:grid-cols-[80px_1fr_1fr_120px]">
-                    <span className="t-mono text-[12px] text-accent">{c.index}</span>
+                    <span className="t-mono text-[14px] text-accent">{c.index}</span>
                     <span className="font-display text-[clamp(30px,3.6vw,60px)] leading-none font-semibold uppercase transition-colors group-hover/dir:text-amber">{t(`categories.${c.slug}.name`)}</span>
                     <span className="hidden text-muted md:block">{t(`categories.${c.slug}.desc`)}</span>
                     <span className="bg-blueprint hidden h-20 w-full rounded-[2px] border border-line p-2 md:block">
@@ -83,7 +83,7 @@ export default function Company() {
             {values.map((v, i) => (
               <Reveal key={i} delay={i * 0.06}>
                 <SpotlightCard className="h-full p-7">
-                  <span className="t-mono text-[11px] text-accent">0{i + 1}</span>
+                  <span className="t-mono text-[13px] text-accent">0{i + 1}</span>
                   <h3 className="font-display mt-10 text-4xl leading-none font-semibold uppercase">{v.title}</h3>
                   <p className="mt-4 text-muted">{v.text}</p>
                 </SpotlightCard>
@@ -103,11 +103,11 @@ export default function Company() {
                       <circle cx="28" cy="22" r="13" stroke="var(--c-line-strong)" />
                       <path d="M4 72c0-15 11-24 24-24s24 9 24 24" stroke="var(--c-line-strong)" />
                     </svg>
-                    <span className="t-label absolute bottom-2 left-2 text-[9px] text-muted">TODO_REPLACE</span>
+                    <span className="t-label absolute bottom-2 left-2 text-[12px] text-muted">TODO_REPLACE</span>
                   </div>
                   <div>
-                    <p className="text-[14px]">{t('company.teamMember')} {String(i + 1).padStart(2, '0')}</p>
-                    <p className="t-mono text-[11px] text-muted">{t('company.teamRole')}</p>
+                    <p className="text-[16px]">{t('company.teamMember')} {String(i + 1).padStart(2, '0')}</p>
+                    <p className="t-mono text-[13px] text-muted">{t('company.teamRole')}</p>
                   </div>
                 </li>
               ))}
@@ -118,9 +118,9 @@ export default function Company() {
             <ul className="mt-8 grid grid-cols-2 gap-4">
               {Array.from({ length: 4 }).map((_, i) => (
                 <li key={i} className="bg-blueprint flex aspect-[1/1.3] flex-col justify-between rounded-[2px] border border-line p-5">
-                  <span className="t-mono text-[10px] text-muted">CERT / 0{i + 1}</span>
+                  <span className="t-mono text-[13px] text-muted">CERT / 0{i + 1}</span>
                   <DimensionDivider label="A4" />
-                  <span className="text-[13.5px] text-text/90">{t('company.certItem')}</span>
+                  <span className="text-[15px] text-text/90">{t('company.certItem')}</span>
                 </li>
               ))}
             </ul>

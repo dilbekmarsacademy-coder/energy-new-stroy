@@ -62,7 +62,7 @@ export default function Projects() {
                 ['—', t('projectsPage.year')],
               ].map(([k, v], i) => (
                 <div key={i} className="border-b border-line pb-3">
-                  <dt className="t-label text-[10px] text-muted">{k}</dt>
+                  <dt className="t-label text-[13px] text-muted">{k}</dt>
                   <dd className="mt-1 text-text">{v}</dd>
                 </div>
               ))}

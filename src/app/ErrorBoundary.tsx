@@ -17,7 +17,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { error: E
         <p className="t-label text-amber">ERROR</p>
         <h1 className="t-h2 mt-4">{i18n.t('common.error')}</h1>
         <p className="mt-4 max-w-[50ch] text-muted">{navigator.onLine ? this.state.error.message : i18n.t('common.offline')}</p>
-        <button type="button" onClick={() => window.location.reload()} className="t-label mt-8 h-11 rounded-[2px] border border-line-strong px-5 text-[12px] hover:border-amber hover:text-amber">
+        <button type="button" onClick={() => window.location.reload()} className="t-label mt-8 h-11 rounded-[2px] border border-line-strong px-5 text-[14px] hover:border-amber hover:text-amber">
           {i18n.t('common.retry')}
         </button>
       </div>

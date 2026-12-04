@@ -250,61 +250,47 @@
   }
 }
 
-/* Maxsus kursor faol bo'lsa: tizim kursorini yashirish (matn maydonlaridan tashqari) */
-@media (pointer: fine) {
-  html.has-cursor,
-  html.has-cursor a,
-  html.has-cursor button,
-  html.has-cursor [role='button'],
-  html.has-cursor label,
-  html.has-cursor summary {
-    cursor: none;
-  }
-  html.has-cursor input,
-  html.has-cursor textarea,
-  html.has-cursor select {
-    cursor: auto;
-  }
-}
-
-/* Chiziqli slayder (range) */
+/* Slayder (range): katta, ushlash oson tutqich */
 .range-line {
   -webkit-appearance: none;
   appearance: none;
-  height: 20px;
+  height: 32px;
   background: transparent;
 }
 .range-line::-webkit-slider-runnable-track {
-  height: 1px;
+  height: 4px;
+  border-radius: 2px;
   background: var(--c-line-strong);
 }
 .range-line::-moz-range-track {
-  height: 1px;
+  height: 4px;
+  border-radius: 2px;
   background: var(--c-line-strong);
 }
 .range-line::-webkit-slider-thumb {
   -webkit-appearance: none;
-  width: 14px;
-  height: 14px;
-  margin-top: -7px;
-  border-radius: 1px;
-  background: var(--c-bg);
-  border: 2px solid var(--c-amber);
-  transform: rotate(45deg);
+  width: 24px;
+  height: 24px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background: var(--c-surface);
+  border: 3px solid var(--c-accent);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  cursor: grab;
 }
 .range-line::-moz-range-thumb {
-  width: 12px;
-  height: 12px;
-  border-radius: 1px;
-  background: var(--c-bg);
-  border: 2px solid var(--c-amber);
-  transform: rotate(45deg);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--c-surface);
+  border: 3px solid var(--c-accent);
+  cursor: grab;
 }
 .range-line:focus-visible {
   outline: none;
 }
 .range-line:focus-visible::-webkit-slider-thumb {
-  box-shadow: 0 0 0 4px var(--c-accent-glow);
+  box-shadow: 0 0 0 5px var(--c-accent-glow);
 }
 
 .dual-range input {

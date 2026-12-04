@@ -27,7 +27,7 @@ export default function Dev3D() {
             <section key={slug} aria-label={p.marking} data-dev-model={slug}>
               <div className="mb-3 flex items-baseline justify-between">
                 <h2 className="font-display text-3xl font-semibold uppercase">{p.marking}</h2>
-                <span className="t-mono text-[11px] text-muted" data-stats={slug}>
+                <span className="t-mono text-[13px] text-muted" data-stats={slug}>
                   {p.generatorParams.kind}
                   {s && ` · draw calls ${s.calls} · tris ${(s.triangles / 1000).toFixed(1)}k · inst ${s.instances}`}
                 </span>

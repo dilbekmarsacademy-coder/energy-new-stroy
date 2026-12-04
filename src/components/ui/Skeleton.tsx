@@ -8,7 +8,7 @@ export function Skeleton({ className, label }: { className?: string; label?: str
       {['left-2 top-2 border-l border-t', 'right-2 top-2 border-r border-t', 'left-2 bottom-2 border-l border-b', 'right-2 bottom-2 border-r border-b'].map((c) => (
         <span key={c} className={clsx('absolute h-3 w-3 border-accent/60', c)} />
       ))}
-      {label && <span className="t-label absolute inset-0 grid place-items-center text-[10px] text-muted">{label}</span>}
+      {label && <span className="t-label absolute inset-0 grid place-items-center text-[13px] text-muted">{label}</span>}
     </div>
   )
 }

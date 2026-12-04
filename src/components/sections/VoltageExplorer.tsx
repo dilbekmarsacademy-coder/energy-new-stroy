@@ -118,7 +118,7 @@ export function VoltageExplorer() {
                 )}
               >
                 <span className={clsx('font-display text-[clamp(28px,3vw,44px)] leading-none font-semibold', active ? 'text-text' : 'text-muted group-hover/kv:text-text')}>{v}</span>
-                <span className="t-label text-[10px] text-muted">{t('common.unitKv')}</span>
+                <span className="t-label text-[13px] text-muted">{t('common.unitKv')}</span>
                 <span className={clsx('absolute inset-x-0 bottom-0 h-0.5 origin-left bg-accent transition-transform duration-500', active ? 'scale-x-100' : 'scale-x-0')} />
               </button>
             )
@@ -129,7 +129,7 @@ export function VoltageExplorer() {
           <div className="relative h-[480px] border-b border-line bg-stage lg:col-span-7 lg:h-[640px] lg:border-r lg:border-b-0">
             <ModelViewer params={params} live mode="hero" autoRotate={!reduced} frameSize={[32, 47, 10]} label={`${kv} kV`} priority={1} />
             <div className="pointer-events-none absolute top-5 left-5 flex flex-col gap-1">
-              <span className="t-label text-[10px] text-muted">{t('home.voltage.selector')}</span>
+              <span className="t-label text-[13px] text-muted">{t('home.voltage.selector')}</span>
               <span className="font-display text-5xl leading-none font-semibold">
                 {kv} <span className="text-2xl text-muted">{t('common.unitKv')}</span>
               </span>
@@ -141,7 +141,7 @@ export function VoltageExplorer() {
               <div className="relative h-[300px] flex-1" aria-hidden="true">
                 {[0, 10, 20, 30, 40, 50].map((m) => (
                   <div key={m} className="absolute inset-x-0 flex items-center gap-2" style={{ bottom: pct(m) }}>
-                    <span className="t-mono w-8 text-right text-[10px] text-muted">{m}</span>
+                    <span className="t-mono w-8 text-right text-[13px] text-muted">{m}</span>
                     <span className="h-px flex-1 bg-line" />
                   </div>
                 ))}
@@ -161,14 +161,14 @@ export function VoltageExplorer() {
                   </div>
                   {/* tayanch balandligi */}
                   <div className="relative flex w-[16%] flex-col items-center justify-end transition-[height] duration-700 ease-[var(--ease-out)]" style={{ height: pct(typ.H) }}>
-                    <span className="t-mono absolute -top-6 text-[11px] whitespace-nowrap text-amber">H {fmtM(typ.H, lang)}</span>
+                    <span className="t-mono absolute -top-6 text-[13px] whitespace-nowrap text-amber">H {fmtM(typ.H, lang)}</span>
                     <svg viewBox="0 0 20 100" preserveAspectRatio="none" className="h-full w-full">
                       <path d="M10 0L4 100M10 0L16 100M5 80h10M6 55h8M7 30h6M2 22h16" stroke="var(--c-accent)" strokeWidth="1" vectorEffect="non-scaling-stroke" fill="none" />
                     </svg>
                   </div>
                 </div>
               </div>
-              <ul className="t-label flex w-[110px] flex-col justify-end gap-3 text-[10px] text-muted">
+              <ul className="t-label flex w-[110px] flex-col justify-end gap-3 text-[13px] text-muted">
                 <li className="flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-muted" />{t('home.voltage.human')}</li>
                 <li className="flex items-center gap-2"><span className="h-2 w-2 bg-line-strong" />{t('home.voltage.building')}</li>
                 <li className="flex items-center gap-2"><span className="h-2 w-2 bg-accent" />{product.marking}</li>
@@ -184,12 +184,12 @@ export function VoltageExplorer() {
                   [t('home.voltage.discs'), `× ${discsFor(kv)}`],
                 ].map(([k, v]) => (
                   <div key={k} className="bg-bg p-4">
-                    <dt className="t-label text-[9.5px] text-muted">{k}</dt>
+                    <dt className="t-label text-[12px] text-muted">{k}</dt>
                     <dd className="t-mono mt-2 text-[16px] text-text">{v}</dd>
                   </div>
                 ))}
               </dl>
-              <Link to={to(paths.product(product.category, product.slug))} className="t-label mt-6 inline-flex items-center gap-2 text-[11px] hover:text-amber">
+              <Link to={to(paths.product(product.category, product.slug))} className="t-label mt-6 inline-flex items-center gap-2 text-[13px] hover:text-amber">
                 {t('home.voltage.open')} · {product.marking} <Icon name="arrowRight" size={15} />
               </Link>
             </div>

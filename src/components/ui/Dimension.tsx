@@ -8,7 +8,7 @@ export function DimensionDivider({ label, className, vertical = false }: { label
         <span className="h-px w-3 bg-current" />
         <svg width="8" height="6" viewBox="0 0 8 6" className="text-amber/70"><path d="M4 0L8 6H0z" fill="currentColor" /></svg>
         <span className="w-px flex-1 bg-current" />
-        {label && <span className="t-label absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -rotate-90 bg-bg px-2 text-[10px] whitespace-nowrap text-muted">{label}</span>}
+        {label && <span className="t-label absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -rotate-90 bg-bg px-2 text-[13px] whitespace-nowrap text-muted">{label}</span>}
         <svg width="8" height="6" viewBox="0 0 8 6" className="rotate-180 text-amber/70"><path d="M4 0L8 6H0z" fill="currentColor" /></svg>
         <span className="h-px w-3 bg-current" />
       </div>
@@ -18,7 +18,7 @@ export function DimensionDivider({ label, className, vertical = false }: { label
       <span className="h-3 w-px bg-current" />
       <svg width="6" height="8" viewBox="0 0 6 8" className="text-amber/70"><path d="M0 4L6 0V8z" fill="currentColor" /></svg>
       <span className="h-px flex-1 bg-current" />
-      {label && <span className="t-label px-3 text-[10px] text-muted">{label}</span>}
+      {label && <span className="t-label px-3 text-[13px] text-muted">{label}</span>}
       <span className="h-px flex-1 bg-current" />
       <svg width="6" height="8" viewBox="0 0 6 8" className="text-amber/70"><path d="M6 4L0 0V8z" fill="currentColor" /></svg>
       <span className="h-3 w-px bg-current" />

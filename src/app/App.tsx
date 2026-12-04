@@ -10,8 +10,6 @@ import { Toaster } from '@/components/ui'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import { BackgroundFX } from '@/components/layout/BackgroundFX'
-import { Cursor } from '@/components/layout/Cursor'
-import { Preloader } from '@/components/layout/Preloader'
 import { RequestDrawer } from '@/components/layout/RequestDrawer'
 import { CompareBar, CompareModal } from '@/components/layout/CompareModal'
 import { CommandPalette } from '@/components/layout/CommandPalette'
@@ -29,7 +27,8 @@ export function App() {
 
   // Lenis + ScrollTrigger (reduced-motion'da native scroll)
   useEffect(() => {
-    initSmoothScroll(reduced)
+    // Tabiiy (brauzer) scroll — g'ildirak bosqichma-bosqich, kechikishsiz ishlaydi
+    initSmoothScroll(true)
     return () => destroySmoothScroll()
   }, [reduced])
 
@@ -55,14 +54,13 @@ export function App() {
 
   return (
     <>
-      <a href="#main" className="sr-only-focusable t-label fixed top-3 left-3 z-[400] rounded-[2px] bg-accent px-4 py-3 text-[11px] text-bg">
+      <a href="#main" className="sr-only-focusable t-label fixed top-3 left-3 z-[400] rounded-[2px] bg-accent px-4 py-3 text-[13px] text-bg">
         {t('common.skip')}
       </a>
       <BackgroundFX />
-      <Preloader />
       <Header />
       {!online && (
-        <div role="status" className="t-label fixed inset-x-0 top-[var(--header-h)] z-[59] border-b border-amber/30 bg-[rgba(255,178,36,0.1)] px-4 py-2 text-center text-[10.5px] text-amber">
+        <div role="status" className="t-label fixed inset-x-0 top-[var(--header-h)] z-[59] border-b border-amber/30 bg-[rgba(255,178,36,0.1)] px-4 py-2 text-center text-[13px] text-amber">
           {t('common.offline')}
         </div>
       )}
@@ -72,7 +70,6 @@ export function App() {
         </ErrorBoundary>
       </main>
       <Footer />
-      <Cursor />
       <Toaster />
       <RequestDrawer />
       <CompareModal />

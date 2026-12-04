@@ -42,7 +42,7 @@ export function MobileMenu() {
           initial={{ clipPath: 'inset(0 0 100% 0)' }}
           animate={{ clipPath: 'inset(0 0 0% 0)' }}
           exit={{ clipPath: 'inset(0 0 100% 0)' }}
-          transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
+          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           data-lenis-prevent
         >
           <div className="bg-blueprint pointer-events-none absolute inset-0 opacity-50" aria-hidden="true" />
@@ -55,11 +55,11 @@ export function MobileMenu() {
                   initial={{ opacity: 0, y: 40 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}
-                  transition={{ duration: 0.7, delay: 0.15 + i * 0.06, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.3, delay: 0.05 + i * 0.03, ease: [0.22, 1, 0.36, 1] }}
                 >
                   <Link to={to(l.to)} onClick={() => setMenu(false)} className="flex items-center justify-between py-4">
                     <span className="flex items-baseline gap-4">
-                      <span className="t-mono text-[11px] text-muted">{String(i + 1).padStart(2, '0')}</span>
+                      <span className="t-mono text-[13px] text-muted">{String(i + 1).padStart(2, '0')}</span>
                       <span className="font-display text-[44px] leading-none font-semibold uppercase">{l.label}</span>
                     </span>
                     <Icon name="arrowUpRight" className="text-muted" />
@@ -67,7 +67,7 @@ export function MobileMenu() {
                 </motion.li>
               ))}
             </ul>
-            <motion.div className="mt-8 flex flex-wrap items-center gap-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }}>
+            <motion.div className="mt-8 flex flex-wrap items-center gap-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
               <LangSwitcher />
               <button
                 type="button"
@@ -75,7 +75,7 @@ export function MobileMenu() {
                   setMenu(false)
                   setPalette(true)
                 }}
-                className="t-label inline-flex h-10 items-center gap-2 rounded-[2px] border border-line px-3 text-[11px] text-muted"
+                className="inline-flex h-11 items-center gap-2 rounded-[4px] border border-line px-4 text-[15px] text-text"
               >
                 <Icon name="search" size={16} /> {t('palette.placeholder').replace('…', '')}
               </button>

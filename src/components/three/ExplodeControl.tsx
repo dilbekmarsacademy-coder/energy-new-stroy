@@ -15,7 +15,7 @@ export function ExplodeControl({ value, onChange, className }: { value: number; 
         onClick={() => onChange(exploded ? 0 : 1)}
         aria-pressed={exploded}
         className={clsx(
-          't-label inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-[10.5px] transition-colors',
+          't-label inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-[13px] transition-colors',
           exploded ? 'border-amber text-amber' : 'border-line text-text hover:border-line-strong',
         )}
       >
@@ -36,7 +36,7 @@ export function ExplodeControl({ value, onChange, className }: { value: number; 
         className="range-line w-full min-w-[90px] flex-1"
         aria-valuetext={`${Math.round(value * 100)}%`}
       />
-      <span className="t-mono w-10 text-right text-[11px] text-muted" aria-hidden="true">
+      <span className="t-mono w-10 text-right text-[13px] text-muted" aria-hidden="true">
         {Math.round(value * 100)}%
       </span>
     </div>

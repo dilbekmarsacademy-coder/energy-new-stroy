@@ -31,7 +31,7 @@ export function MaterialSwitcher({
             aria-checked={finish === o.v}
             onClick={() => onChange(o.v, ral)}
             className={clsx(
-              't-label flex items-center justify-center gap-2 rounded-[2px] px-2 py-2 text-[10px] transition-colors',
+              't-label flex items-center justify-center gap-2 rounded-[2px] px-2 py-2 text-[13px] transition-colors',
               finish === o.v ? 'bg-surface-2 text-text' : 'text-muted hover:text-text',
             )}
           >

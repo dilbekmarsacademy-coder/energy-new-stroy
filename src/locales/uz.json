@@ -681,7 +681,16 @@
     "emptyText": "Filtrlarni o'zgartiring yoki buyurtma bo'yicha ishlab chiqarish uchun so'rov yuboring.",
     "min": "min",
     "max": "max",
-    "allCategories": "Barcha kategoriyalar"
+    "allCategories": "Barcha kategoriyalar",
+    "sort": "Saralash",
+    "sortDefault": "Odatiy tartib",
+    "sortHAsc": "Balandlik: pastdan balandga",
+    "sortHDesc": "Balandlik: balanddan pastga",
+    "sortMAsc": "Massa: yengildan og'irga",
+    "sortMDesc": "Massa: og'irdan yengilga",
+    "sortVAsc": "Kuchlanish: kichikdan kattaga",
+    "showResults": "Natijalarni ko'rsatish ({{count}})",
+    "clearFilters": "Filtrlarni tozalash"
   },
   "product": {
     "breadcrumbs": "Navigatsiya zanjiri",

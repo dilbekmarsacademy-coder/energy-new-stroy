@@ -35,7 +35,7 @@ export function RequestDrawer() {
             <Button icon="arrowRight" className="w-full" onClick={() => go(`${paths.contact}#lead-form`)}>
               {t('drawer.send')}
             </Button>
-            <button type="button" onClick={clear} className="t-label self-start text-[10.5px] text-muted hover:text-danger">
+            <button type="button" onClick={clear} className="t-label self-start text-[13px] text-muted hover:text-danger">
               {t('common.clear')}
             </button>
           </div>
@@ -68,12 +68,12 @@ export function RequestDrawer() {
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0">
                         <p className="font-display truncate text-xl leading-tight font-semibold uppercase">{p.marking}</p>
-                        <p className="t-mono mt-0.5 truncate text-[11px] text-muted">{productSummary(p, t, lang)}</p>
+                        <p className="t-mono mt-0.5 truncate text-[13px] text-muted">{productSummary(p, t, lang)}</p>
                       </div>
                       <IconButton icon="trash" label={`${t('common.remove')}: ${p.marking}`} onClick={() => remove(it.slug)} size={34} />
                     </div>
                     <div className="mt-3 flex items-center gap-2">
-                      <span className="t-label text-[10px] text-muted">{t('drawer.qty')}</span>
+                      <span className="t-label text-[13px] text-muted">{t('drawer.qty')}</span>
                       <div className="flex items-center rounded-[2px] border border-line">
                         <button type="button" aria-label={t('drawer.decrease')} onClick={() => setQty(it.slug, it.qty - 1)} className="grid h-8 w-8 place-items-center text-muted hover:text-text">
                           <Icon name="minus" size={14} />
@@ -85,7 +85,7 @@ export function RequestDrawer() {
                           value={it.qty}
                           onChange={(e) => setQty(it.slug, Number(e.target.value) || 1)}
                           aria-label={`${t('drawer.qty')}: ${p.marking}`}
-                          className="t-mono h-8 w-14 border-x border-line bg-transparent text-center text-[13px] [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
+                          className="t-mono h-8 w-14 border-x border-line bg-transparent text-center text-[15px] [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
                         />
                         <button type="button" aria-label={t('drawer.increase')} onClick={() => setQty(it.slug, it.qty + 1)} className="grid h-8 w-8 place-items-center text-muted hover:text-text">
                           <Icon name="plus" size={14} />

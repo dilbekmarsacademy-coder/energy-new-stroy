@@ -15,11 +15,11 @@ export function SpecTable({ product, className, caption, compact = false }: { pr
       <tbody>
         {rows.map((r) => (
           <tr key={r.key} className="border-b border-line align-top last:border-b-0">
-            <th scope="row" className={clsx('pr-4 font-normal text-muted', compact ? 'py-2 text-[13px]' : 'py-3 text-[14px]')}>
+            <th scope="row" className={clsx('pr-4 font-normal text-muted', compact ? 'py-2 text-[15px]' : 'py-3 text-[16px]')}>
               {r.label}
-              {r.ru && <span className="t-mono mt-0.5 block text-[10.5px] text-subtle">{r.ru}</span>}
+              {r.ru && <span className="t-mono mt-0.5 block text-[13px] text-subtle">{r.ru}</span>}
             </th>
-            <td className={clsx('t-mono text-right text-text', compact ? 'py-2 text-[12.5px]' : 'py-3 text-[13.5px]', r.key === 'note' && 'text-left font-sans text-[13px] text-muted')}>
+            <td className={clsx('t-mono text-right text-text', compact ? 'py-2 text-[14px]' : 'py-3 text-[15px]', r.key === 'note' && 'text-left font-sans text-[15px] text-muted')}>
               {r.value}
             </td>
           </tr>

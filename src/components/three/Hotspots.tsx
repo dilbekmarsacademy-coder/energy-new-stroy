@@ -85,7 +85,7 @@ function Marker({
             )}
             aria-hidden="true"
           />
-          <span className="t-label pointer-events-none absolute top-1/2 left-full ml-2 -translate-y-1/2 rounded-[2px] border border-line bg-[rgb(var(--bg-rgb)/0.85)] px-2 py-1 text-[10px] whitespace-nowrap text-text opacity-0 transition-opacity duration-200 group-hover/hs:opacity-100 group-focus-visible/hs:opacity-100">
+          <span className="t-label pointer-events-none absolute top-1/2 left-full ml-2 -translate-y-1/2 rounded-[2px] border border-line bg-[rgb(var(--bg-rgb)/0.85)] px-2 py-1 text-[13px] whitespace-nowrap text-text opacity-0 transition-opacity duration-200 group-hover/hs:opacity-100 group-focus-visible/hs:opacity-100">
             {text}
           </span>
         </button>

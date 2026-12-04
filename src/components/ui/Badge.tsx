@@ -7,7 +7,7 @@ export function Badge({ children, tone = 'default', className, title }: { childr
     <span
       title={title}
       className={clsx(
-        't-label inline-flex h-6 items-center gap-1.5 rounded-[2px] border px-2 text-[10px]',
+        'inline-flex min-h-6 items-center gap-1.5 rounded-[3px] border px-2 text-[12.5px] font-medium',
         tone === 'default' && 'border-line text-muted',
         tone === 'accent' && 'border-[rgba(47,140,255,0.4)] bg-[rgba(47,140,255,0.08)] text-accent',
         tone === 'amber' && 'border-[rgba(255,178,36,0.4)] bg-[rgba(255,178,36,0.06)] text-amber',

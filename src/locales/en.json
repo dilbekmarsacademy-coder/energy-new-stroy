@@ -681,7 +681,16 @@
     "emptyText": "Change the filters or send a made-to-order inquiry.",
     "min": "min",
     "max": "max",
-    "allCategories": "All categories"
+    "allCategories": "All categories",
+    "sort": "Sort",
+    "sortDefault": "Default order",
+    "sortHAsc": "Height: low to high",
+    "sortHDesc": "Height: high to low",
+    "sortMAsc": "Mass: light to heavy",
+    "sortMDesc": "Mass: heavy to light",
+    "sortVAsc": "Voltage: low to high",
+    "showResults": "Show results ({{count}})",
+    "clearFilters": "Clear filters"
   },
   "product": {
     "breadcrumbs": "Breadcrumbs",

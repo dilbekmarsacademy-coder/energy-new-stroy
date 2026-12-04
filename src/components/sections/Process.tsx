@@ -42,7 +42,7 @@ export function Process() {
           <div className="lg:sticky lg:top-[calc(var(--header-h)+40px)]">
             <SectionLabel>{t('home.process.label')}</SectionLabel>
             <RevealText id="proc-title" text={t('home.process.title')} className="t-h2 mt-5" />
-            <p className="t-mono mt-8 text-[11px] text-muted">GOST 9.307 · KM / KMD · QC</p>
+            <p className="t-mono mt-8 text-[13px] text-muted">GOST 9.307 · KM / KMD · QC</p>
           </div>
         </div>
         <div ref={wrap} className="relative lg:col-span-7 lg:col-start-6">
@@ -57,7 +57,7 @@ export function Process() {
                     <path d={ICONS[i]} />
                   </svg>
                   <div>
-                    <p className="t-mono text-[11px] text-accent">{String(i + 1).padStart(2, '0')} / 05</p>
+                    <p className="t-mono text-[13px] text-accent">{String(i + 1).padStart(2, '0')} / 05</p>
                     <h3 className="font-display mt-2 text-[clamp(32px,3.4vw,52px)] leading-none font-semibold uppercase">{s.title}</h3>
                     <p className="mt-4 max-w-[56ch] text-muted">{s.text}</p>
                   </div>

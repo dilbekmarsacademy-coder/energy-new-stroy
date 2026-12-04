@@ -25,24 +25,24 @@ export function BlueprintFrame({ previewSlug, title, meta, index, className, ima
       <span aria-hidden="true" className="absolute top-8 right-10 left-10 flex items-center text-amber/80 opacity-0 transition-all duration-500 group-hover/fr:top-6 group-hover/fr:opacity-100">
         <span className="h-2.5 w-px bg-current" />
         <span className="h-px flex-1 bg-current" />
-        <span className="t-mono px-2 text-[10px]">L</span>
+        <span className="t-mono px-2 text-[13px]">L</span>
         <span className="h-px flex-1 bg-current" />
         <span className="h-2.5 w-px bg-current" />
       </span>
       <span aria-hidden="true" className="absolute top-12 bottom-16 left-8 flex flex-col items-center text-amber/80 opacity-0 transition-all duration-500 group-hover/fr:left-6 group-hover/fr:opacity-100">
         <span className="h-px w-2.5 bg-current" />
         <span className="w-px flex-1 bg-current" />
-        <span className="t-mono py-2 text-[10px]">H</span>
+        <span className="t-mono py-2 text-[13px]">H</span>
         <span className="w-px flex-1 bg-current" />
         <span className="h-px w-2.5 bg-current" />
       </span>
-      <span className="t-mono absolute top-5 right-6 text-[10.5px] text-muted">{index}</span>
+      <span className="t-mono absolute top-5 right-6 text-[13px] text-muted">{index}</span>
       <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-gradient-to-t from-[rgb(var(--bg-rgb)/0.92)] to-transparent p-5 pt-12">
         <span>
           <span className="block text-[15px] text-text">{title}</span>
-          <span className="t-label mt-1 block text-[10px] text-muted">{meta}</span>
+          <span className="t-label mt-1 block text-[13px] text-muted">{meta}</span>
         </span>
-        <span className="t-label rounded-[2px] border border-dashed border-line-strong px-2 py-1 text-[9.5px] text-muted">TODO_REPLACE</span>
+        <span className="t-label rounded-[2px] border border-dashed border-line-strong px-2 py-1 text-[12px] text-muted">TODO_REPLACE</span>
       </figcaption>
     </figure>
   )

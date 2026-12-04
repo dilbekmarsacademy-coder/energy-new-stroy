@@ -68,7 +68,7 @@ function ProductInner({ slug }: { slug: string }) {
     <>
       <Seo title={t('meta.product.title', { marking: p.marking, category: catName })} description={t('meta.product.description', { marking: p.marking, summary })} path={path} type="product" jsonLd={ld} />
       <div className="container-x pt-[calc(var(--header-h)+28px)]">
-        <nav aria-label={t('product.breadcrumbs')} className="t-label flex flex-wrap items-center gap-2 text-[10.5px] text-muted">
+        <nav aria-label={t('product.breadcrumbs')} className="t-label flex flex-wrap items-center gap-2 text-[13px] text-muted">
           <Link to={to('/')} className="hover:text-text">{t('nav.home')}</Link>
           <span aria-hidden="true">/</span>
           <Link to={to(paths.catalog)} className="hover:text-text">{t('nav.catalog')}</Link>
@@ -96,9 +96,9 @@ function ProductInner({ slug }: { slug: string }) {
                   </Badge>
                 )}
               </div>
-              {!p.verified && <p className="mt-3 text-[12.5px] text-muted">{t('common.demoHint')}</p>}
+              {!p.verified && <p className="mt-3 text-[14px] text-muted">{t('common.demoHint')}</p>}
               <div className="mt-6 rounded-[4px] border border-line bg-surface px-5 py-2">
-                <h2 className="t-label pt-3 pb-1 text-[10px] text-muted">{t('product.specTitle')}</h2>
+                <h2 className="t-label pt-3 pb-1 text-[13px] text-muted">{t('product.specTitle')}</h2>
                 <SpecTable product={p} />
               </div>
               <div className="mt-5 grid grid-cols-2 gap-2">
@@ -129,7 +129,7 @@ function ProductInner({ slug }: { slug: string }) {
                 <Reveal key={k} delay={i * 0.08} className="rounded-[4px] border border-line bg-surface p-6">
                   <span className="block h-10 w-10 rounded-[2px] border border-white/10" style={{ background: k === 'hot' ? 'linear-gradient(135deg,#e5ebf0,#8e98a3)' : 'linear-gradient(135deg,#13447C,#C5C7C4)' }} aria-hidden="true" />
                   <h3 className="font-display mt-5 text-3xl leading-none font-semibold uppercase">{t(`home.trust.${k}.title`)}</h3>
-                  <p className="mt-3 text-[14.5px] text-muted">{t(`home.trust.${k}.text`)}</p>
+                  <p className="mt-3 text-[16px] text-muted">{t(`home.trust.${k}.text`)}</p>
                 </Reveal>
               ))}
             </div>
@@ -153,13 +153,13 @@ function ProductInner({ slug }: { slug: string }) {
 
         <nav className="mt-20 grid grid-cols-2 border-y border-line" aria-label={`${t('common.prev')} / ${t('common.next')}`}>
           <Link to={to(paths.product(prev.category, prev.slug))} className="group/pn flex flex-col gap-2 border-r border-line py-8 pr-4 transition-colors hover:bg-surface md:px-6">
-            <span className="t-label flex items-center gap-2 text-[10.5px] text-muted">
+            <span className="t-label flex items-center gap-2 text-[13px] text-muted">
               <Icon name="arrowLeft" size={14} className="transition-transform group-hover/pn:-translate-x-1" /> {t('common.prev')}
             </span>
             <span className="font-display text-3xl font-semibold uppercase md:text-5xl">{prev.marking}</span>
           </Link>
           <Link to={to(paths.product(next.category, next.slug))} className="group/pn flex flex-col items-end gap-2 py-8 pl-4 text-right transition-colors hover:bg-surface md:px-6">
-            <span className="t-label flex items-center gap-2 text-[10.5px] text-muted">
+            <span className="t-label flex items-center gap-2 text-[13px] text-muted">
               {t('common.next')} <Icon name="arrowRight" size={14} className="transition-transform group-hover/pn:translate-x-1" />
             </span>
             <span className="font-display text-3xl font-semibold uppercase md:text-5xl">{next.marking}</span>

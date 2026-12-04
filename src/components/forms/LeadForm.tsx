@@ -109,7 +109,7 @@ export function LeadForm({ className, compact = false }: { className?: string; c
     const err = errors[name]?.message as string | undefined
     return (
       <div className="flex flex-col gap-2">
-        <label htmlFor={`${uid}-${name}`} className="t-label flex items-center justify-between text-[10.5px] text-muted">
+        <label htmlFor={`${uid}-${name}`} className="flex items-center justify-between text-[16px] font-semibold text-text">
           <span>
             {label}
             {!optional && <span className="ml-1 text-amber" aria-hidden="true">*</span>}
@@ -118,7 +118,7 @@ export function LeadForm({ className, compact = false }: { className?: string; c
         {input}
         <AnimatePresence>
           {err && (
-            <motion.p id={`${uid}-${name}-err`} initial={{ opacity: 0, y: -4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="flex items-center gap-1.5 text-[13px] text-danger" role="alert">
+            <motion.p id={`${uid}-${name}-err`} initial={{ opacity: 0, y: -4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="flex items-center gap-1.5 text-[15px] text-danger" role="alert">
               <Icon name="close" size={13} /> {err}
             </motion.p>
           )}
@@ -175,16 +175,16 @@ export function LeadForm({ className, compact = false }: { className?: string; c
   return (
     <form id="lead-form" noValidate onSubmit={handleSubmit(onSubmit)} className={clsx('relative rounded-[4px] border border-line bg-surface p-6 md:p-10', className)} aria-label={t('form.title')}>
       <div className="mb-8 flex items-center justify-between">
-        <p className="t-label text-[10.5px] text-accent">{t('form.title')}</p>
-        <span className="t-mono text-[10.5px] text-muted">FORM / ENS-01</span>
+        <p className="t-label text-[13px] text-accent">{t('form.title')}</p>
+        <span className="t-mono text-[13px] text-muted">FORM / ENS-01</span>
       </div>
 
       {hasList && (
         <div className="mb-8 rounded-[2px] border border-amber/30 bg-[rgba(255,178,36,0.04)] p-4">
-          <p className="t-label mb-3 text-[10px] text-amber">{t('form.requestItems')}</p>
+          <p className="t-label mb-3 text-[13px] text-amber">{t('form.requestItems')}</p>
           <ul className="flex flex-wrap gap-2">
             {items.map((i) => (
-              <li key={i.slug} className="t-mono rounded-[2px] border border-line bg-bg px-2.5 py-1 text-[12px]">
+              <li key={i.slug} className="t-mono rounded-[2px] border border-line bg-bg px-2.5 py-1 text-[14px]">
                 {productBySlug(i.slug)?.marking} <span className="text-muted">× {i.qty}</span>
               </li>
             ))}
@@ -223,7 +223,7 @@ export function LeadForm({ className, compact = false }: { className?: string; c
           {field('message', t('form.message'), <textarea {...register('message')} {...aria('message')} rows={4} placeholder={t('form.messagePh')} className="field resize-y" />, true)}
         </div>
         <div className={clsx('flex flex-col gap-2', !compact && 'md:col-span-2')}>
-          <span className="t-label text-[10.5px] text-muted" id={`${uid}-file-label`}>
+          <span className="text-[16px] font-semibold text-text" id={`${uid}-file-label`}>
             {t('form.file')}
           </span>
           <div
@@ -240,11 +240,11 @@ export function LeadForm({ className, compact = false }: { className?: string; c
             <div className="flex min-w-0 items-center gap-3">
               <Icon name="file" className="shrink-0 text-muted" />
               {file ? (
-                <span className="t-mono truncate text-[12.5px]">
+                <span className="t-mono truncate text-[14px]">
                   {file.name} <span className="text-muted">· {(file.size / 1024 / 1024).toFixed(2)} MB</span>
                 </span>
               ) : (
-                <span className="text-[13.5px] text-muted">{t('form.fileHint')}</span>
+                <span className="text-[15px] text-muted">{t('form.fileHint')}</span>
               )}
             </div>
             <div className="flex shrink-0 gap-2">
@@ -268,7 +268,7 @@ export function LeadForm({ className, compact = false }: { className?: string; c
             </div>
           </div>
           {fileError && (
-            <p className="text-[13px] text-danger" role="alert">
+            <p className="text-[15px] text-danger" role="alert">
               {fileError}
             </p>
           )}
@@ -276,7 +276,7 @@ export function LeadForm({ className, compact = false }: { className?: string; c
       </div>
 
       <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 md:flex-row md:items-center md:justify-between">
-        <p className="max-w-[52ch] text-[12.5px] text-muted">{t('form.privacy')}</p>
+        <p className="max-w-[52ch] text-[14px] text-muted">{t('form.privacy')}</p>
         <Button type="submit" size="lg" icon="arrowRight" magnetic disabled={isSubmitting}>
           {isSubmitting ? t('form.sending') : t('form.submit')}
         </Button>

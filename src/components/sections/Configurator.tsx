@@ -23,7 +23,7 @@ function Chips<T extends string | number>({ label, value, options, onChange, ren
   const { t } = useTranslation()
   return (
     <fieldset>
-      <legend className="t-label mb-2.5 text-[10px] text-muted">{label}</legend>
+      <legend className="t-label mb-2.5 text-[13px] text-muted">{label}</legend>
       <div className="flex flex-wrap gap-1.5">
         {[null, ...options].map((o) => {
           const active = o === value
@@ -34,7 +34,7 @@ function Chips<T extends string | number>({ label, value, options, onChange, ren
               aria-pressed={active}
               onClick={() => onChange(o as T | null)}
               className={clsx(
-                't-mono h-8 rounded-[2px] border px-2.5 text-[11.5px] transition-colors',
+                't-mono h-8 rounded-[2px] border px-2.5 text-[13px] transition-colors',
                 active ? 'border-accent bg-[rgba(47,140,255,0.1)] text-text' : 'border-line text-muted hover:border-line-strong hover:text-text',
               )}
             >
@@ -90,11 +90,11 @@ export function Configurator() {
           <Chips label={t('home.configurator.wind')} value={f.wind as (typeof REGIONS)[number] | null} options={REGIONS} onChange={(v) => set('wind', v)} />
         </div>
         <div className="mt-4 flex items-center justify-between">
-          <p className="t-label text-[10.5px] text-muted" aria-live="polite">
+          <p className="t-label text-[13px] text-muted" aria-live="polite">
             {t('common.results', { count: results.length })}
           </p>
           {anyFilter && (
-            <button type="button" onClick={() => setSp(new URLSearchParams(), { replace: true, preventScrollReset: true })} className="t-label text-[10.5px] text-muted hover:text-amber">
+            <button type="button" onClick={() => setSp(new URLSearchParams(), { replace: true, preventScrollReset: true })} className="t-label text-[13px] text-muted hover:text-amber">
               {t('common.reset')} ×
             </button>
           )}
@@ -124,7 +124,7 @@ export function Configurator() {
                       </span>
                       <span className="min-w-0">
                         <span className="font-display block text-[24px] leading-none font-semibold uppercase">{p.marking}</span>
-                        <span className="t-mono mt-1.5 block truncate text-[11px] text-muted">{productSummary(p, t, lang)}</span>
+                        <span className="t-mono mt-1.5 block truncate text-[13px] text-muted">{productSummary(p, t, lang)}</span>
                       </span>
                       <span className="flex flex-col items-end gap-1.5">
                         {!p.verified && <Badge tone="demo">DEMO</Badge>}
@@ -155,7 +155,7 @@ function SelectedPanel({ slug, explode, to }: { slug: string; explode: ReturnTyp
       <div className="relative h-[440px] overflow-hidden rounded-[4px] border border-line bg-stage md:h-[520px]">
         <ModelViewer key={slug} product={p} mode="detail" explode={explode.ref} label={t('viewer.canvasLabel', { name: p.marking })} priority={1} />
         <div className="pointer-events-none absolute top-4 left-4">
-          <p className="t-label text-[10px] text-muted">{t('home.configurator.selected')}</p>
+          <p className="t-label text-[13px] text-muted">{t('home.configurator.selected')}</p>
           <p className="font-display text-3xl leading-none font-semibold uppercase">{p.marking}</p>
         </div>
         <div className="glass absolute right-4 bottom-4 left-4 rounded-[2px] border border-line px-3 py-2">
@@ -176,7 +176,7 @@ function SelectedPanel({ slug, explode, to }: { slug: string; explode: ReturnTyp
           <Button onClick={a.toggleCompare} variant="ghost" iconLeft={a.inCompare ? 'check' : 'compare'} className="flex-1 md:flex-none">
             {a.inCompare ? t('common.inCompare') : t('common.compare')}
           </Button>
-          <Link to={to} className="t-label mt-2 inline-flex items-center gap-2 text-[11px] text-text hover:text-amber">
+          <Link to={to} className="t-label mt-2 inline-flex items-center gap-2 text-[13px] text-text hover:text-amber">
             {t('home.configurator.openProduct')} <Icon name="arrowRight" size={15} />
           </Link>
         </div>

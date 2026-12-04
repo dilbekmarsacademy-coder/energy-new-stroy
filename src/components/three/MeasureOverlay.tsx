@@ -110,7 +110,7 @@ export function MeasureOverlay({
               ref={(el) => {
                 labels.current[i] = el
               }}
-              className="t-mono rounded-[2px] border border-amber/40 bg-[rgb(var(--bg-rgb)/0.85)] px-2 py-0.5 text-[11px] whitespace-nowrap text-amber"
+              className="t-mono rounded-[2px] border border-amber/40 bg-[rgb(var(--bg-rgb)/0.85)] px-2 py-0.5 text-[13px] whitespace-nowrap text-amber"
               style={{ opacity: 0 }}
             >
               {label(l.d.key, l.d.value)}

@@ -18,7 +18,7 @@ interface Common {
 }
 
 const base =
-  'group/btn relative inline-flex items-center justify-center gap-2.5 font-mono uppercase tracking-[0.12em] select-none transition-[background,color,border-color,box-shadow] duration-300 ease-[var(--ease-out)] disabled:opacity-40 disabled:pointer-events-none whitespace-nowrap'
+  'group/btn relative inline-flex items-center justify-center gap-2.5 font-sans font-semibold uppercase tracking-[0.04em] select-none transition-[background,color,border-color,box-shadow] duration-300 ease-[var(--ease-out)] disabled:opacity-40 disabled:pointer-events-none whitespace-nowrap'
 
 const variants: Record<Variant, string> = {
   primary:
@@ -29,9 +29,9 @@ const variants: Record<Variant, string> = {
   subtle: 'border border-line text-muted hover:text-text hover:border-line-strong bg-surface',
 }
 const sizes: Record<Size, string> = {
-  sm: 'h-9 px-3.5 text-[11px] rounded-[2px]',
-  md: 'h-11 px-5 text-[12px] rounded-[2px]',
-  lg: 'h-14 px-7 text-[12.5px] rounded-[2px]',
+  sm: 'h-11 px-4 text-[14px] rounded-[4px]',
+  md: 'h-12 px-6 text-[15px] rounded-[4px]',
+  lg: 'h-14 px-8 text-[16px] rounded-[4px]',
 }
 
 function Inner({ icon, iconLeft, children }: Pick<Common, 'icon' | 'iconLeft' | 'children'>) {
@@ -62,7 +62,7 @@ export const Button = forwardRef<HTMLButtonElement, Common & ButtonHTMLAttribute
           else if (fwd) (fwd as React.MutableRefObject<HTMLButtonElement | null>).current = el
         }}
         type={rest.type ?? 'button'}
-        className={clsx(base, variants[variant], variant !== 'link' && sizes[size], variant === 'link' && 'text-[12px]', className)}
+        className={clsx(base, variants[variant], variant !== 'link' && sizes[size], variant === 'link' && 'text-[15px] font-semibold', className)}
         {...rest}
       >
         <Inner icon={icon} iconLeft={iconLeft}>
@@ -87,7 +87,7 @@ export function ButtonLink({
 }: Common & { to?: string; href?: string; download?: boolean | string; target?: string; rel?: string; 'aria-label'?: string; onClick?: () => void }) {
   const ref = useRef<HTMLAnchorElement>(null)
   useMagnetic(ref, 0.25, magnetic)
-  const cls = clsx(base, variants[variant], variant !== 'link' && sizes[size], variant === 'link' && 'text-[12px]', className)
+  const cls = clsx(base, variants[variant], variant !== 'link' && sizes[size], variant === 'link' && 'text-[15px] font-semibold', className)
   if (to)
     return (
       <Link ref={ref} to={to} className={cls} {...rest}>
@@ -105,11 +105,11 @@ export function ButtonLink({
   )
 }
 
-/** Faqat ikonka bilan kvadrat tugma */
+/** Ikonkali tugma. `text` berilsa — katta ekranda (xl) ikonka yonida yozuv ham ko'rinadi */
 export const IconButton = forwardRef<
   HTMLButtonElement,
-  { icon: IconName; label: string; active?: boolean; size?: number } & ButtonHTMLAttributes<HTMLButtonElement>
->(function IconButton({ icon, label, active, size = 40, className, ...rest }, ref) {
+  { icon: IconName; label: string; active?: boolean; size?: number; text?: string } & ButtonHTMLAttributes<HTMLButtonElement>
+>(function IconButton({ icon, label, active, size = 40, text, className, ...rest }, ref) {
   return (
     <button
       ref={ref}
@@ -117,14 +117,16 @@ export const IconButton = forwardRef<
       aria-label={label}
       title={label}
       className={clsx(
-        'inline-flex shrink-0 items-center justify-center rounded-[2px] border transition-colors duration-300',
+        'inline-flex shrink-0 items-center justify-center gap-2 rounded-[4px] border transition-colors duration-300',
+        text && 'xl:justify-start xl:px-2.5',
         active ? 'border-accent bg-[rgba(47,140,255,0.12)] text-accent' : 'border-line text-muted hover:border-line-strong hover:text-text',
         className,
       )}
-      style={{ width: size, height: size }}
+      style={{ minWidth: size, height: size }}
       {...rest}
     >
-      <Icon name={icon} size={18} />
+      <Icon name={icon} size={20} />
+      {text && <span className="hidden text-[14px] font-medium whitespace-nowrap xl:inline">{text}</span>}
     </button>
   )
 })

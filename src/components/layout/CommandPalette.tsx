@@ -137,7 +137,7 @@ export function CommandPalette() {
                 aria-activedescendant={results[idx] ? `${listId}-${idx}` : undefined}
                 className="h-14 flex-1 bg-transparent text-[16px] text-text outline-none placeholder:text-[var(--c-placeholder)]"
               />
-              <kbd className="t-label rounded-[2px] border border-line px-1.5 py-0.5 text-[9.5px] text-muted">ESC</kbd>
+              <kbd className="t-label rounded-[2px] border border-line px-1.5 py-0.5 text-[12px] text-muted">ESC</kbd>
             </div>
             <ul id={listId} role="listbox" aria-label={t('palette.label')} className="max-h-[52vh] overflow-y-auto py-2">
               {results.length === 0 && <li className="px-5 py-10 text-center text-muted">{t('palette.empty')}</li>}
@@ -146,7 +146,7 @@ export function CommandPalette() {
                 lastGroup = r.group
                 return (
                   <li key={r.id} role="presentation">
-                    {header && <p className="t-label px-5 pt-3 pb-1.5 text-[9.5px] text-muted">{t(`palette.${r.group}`)}</p>}
+                    {header && <p className="t-label px-5 pt-3 pb-1.5 text-[12px] text-muted">{t(`palette.${r.group}`)}</p>}
                     <div
                       id={`${listId}-${i}`}
                       role="option"
@@ -157,15 +157,15 @@ export function CommandPalette() {
                     >
                       <span className="flex min-w-0 items-center gap-3">
                         <Icon name={r.group === 'models' ? 'cube' : 'arrowRight'} size={16} className={i === idx ? 'text-accent' : 'text-muted'} />
-                        <span className={clsx('truncate', r.group === 'models' && 't-mono text-[14px]')}>{r.label}</span>
+                        <span className={clsx('truncate', r.group === 'models' && 't-mono text-[16px]')}>{r.label}</span>
                       </span>
-                      <span className="t-mono truncate text-[11px] text-muted">{r.hint}</span>
+                      <span className="t-mono truncate text-[13px] text-muted">{r.hint}</span>
                     </div>
                   </li>
                 )
               })}
             </ul>
-            <p className="t-label border-t border-line px-5 py-3 text-[9.5px] text-muted">{t('palette.hint')}</p>
+            <p className="t-label border-t border-line px-5 py-3 text-[12px] text-muted">{t('palette.hint')}</p>
           </motion.div>
         </div>
       )}

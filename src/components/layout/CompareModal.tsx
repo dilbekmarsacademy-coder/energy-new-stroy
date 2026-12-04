@@ -28,10 +28,10 @@ export function CompareModal() {
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full min-w-[640px] table-fixed border-collapse text-left">
-            <caption className="t-label caption-bottom px-7 py-4 text-left text-[10px] text-muted">{t('compare.diffHint')}</caption>
+            <caption className="t-label caption-bottom px-7 py-4 text-left text-[13px] text-muted">{t('compare.diffHint')}</caption>
             <thead>
               <tr className="border-b border-line">
-                <th scope="col" className="t-label w-[220px] px-7 py-4 align-bottom text-[10px] font-normal text-muted">{t('compare.parameter')}</th>
+                <th scope="col" className="t-label w-[220px] px-7 py-4 align-bottom text-[13px] font-normal text-muted">{t('compare.parameter')}</th>
                 {list.map((p) => (
                   <th key={p.slug} scope="col" className="px-4 py-4 align-bottom font-normal">
                     <div className="bg-blueprint mb-3 h-28 rounded-[2px] border border-line p-2">
@@ -55,12 +55,12 @@ export function CompareModal() {
                 const differs = list.length > 1 && new Set(vals).size > 1
                 return (
                   <tr key={k} className="border-b border-line last:border-0">
-                    <th scope="row" className="px-7 py-3 text-[13.5px] font-normal text-muted">
+                    <th scope="row" className="px-7 py-3 text-[15px] font-normal text-muted">
                       {label?.label}
-                      {label?.ru && <span className="t-mono block text-[10px] text-subtle">{label.ru}</span>}
+                      {label?.ru && <span className="t-mono block text-[13px] text-subtle">{label.ru}</span>}
                     </th>
                     {vals.map((v, i) => (
-                      <td key={i} className={clsx('t-mono px-4 py-3 text-[13px]', differs ? 'text-amber' : 'text-text', k === 'note' && 'font-sans text-[12.5px]')}>
+                      <td key={i} className={clsx('t-mono px-4 py-3 text-[15px]', differs ? 'text-amber' : 'text-text', k === 'note' && 'font-sans text-[14px]')}>
                         {v}
                       </td>
                     ))}
@@ -90,7 +90,7 @@ export function CompareBar() {
           exit={{ y: 80, opacity: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           onClick={() => setOpen(true)}
-          className="glass t-label fixed bottom-4 left-4 z-[70] inline-flex h-12 items-center gap-3 rounded-[2px] border border-accent/50 px-4 text-[11px] text-text shadow-[0_10px_40px_rgba(0,0,0,0.5)] hover:border-amber hover:text-amber"
+          className="glass t-label fixed bottom-4 left-4 z-[70] inline-flex h-12 items-center gap-3 rounded-[2px] border border-accent/50 px-4 text-[13px] text-text shadow-[0_10px_40px_rgba(0,0,0,0.5)] hover:border-amber hover:text-amber"
         >
           <Icon name="compare" size={17} />
           {t('compare.open', { count })}

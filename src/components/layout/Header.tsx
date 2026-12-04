@@ -41,7 +41,7 @@ export function LangSwitcher({ className }: { className?: string }) {
           lang={l}
           aria-pressed={l === lang}
           onClick={() => change(l)}
-          className={clsx('t-label h-8 min-w-9 rounded-[2px] px-2 text-[10.5px] transition-colors', l === lang ? 'bg-surface-2 text-text' : 'text-muted hover:text-text')}
+          className={clsx('h-9 min-w-10 rounded-[3px] px-2 text-[14px] font-semibold transition-colors', l === lang ? 'bg-surface-2 text-text' : 'text-muted hover:text-text')}
         >
           {l.toUpperCase()}
         </button>
@@ -65,7 +65,7 @@ export function Header() {
   const closeTimer = useRef<ReturnType<typeof setTimeout>>(undefined)
 
   useEffect(() => {
-    const onScroll = () => setScrolled((getLenis()?.scroll ?? window.scrollY) > 24)
+    const onScroll = () => setScrolled(Math.max(window.scrollY, getLenis()?.scroll ?? 0) > 24)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -90,14 +90,15 @@ export function Header() {
     { to: paths.contact, label: t('nav.contact') },
   ]
   const preview = productBySlug(categories.find((c) => c.slug === hoverCat)!.previewSlug)!
-  const solid = scrolled || mega || menuOpen
+  const isHome = stripLang(pathname) === '/'
+  const solid = scrolled || mega || menuOpen || !isHome
 
   return (
     <>
       <header
         className={clsx(
           'fixed inset-x-0 top-0 z-[60] transition-[background,border-color,backdrop-filter] duration-500',
-          solid ? 'glass border-b border-line' : 'border-b border-transparent bg-transparent',
+          solid ? 'border-b border-line bg-[rgb(var(--bg-rgb)/0.96)] backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.06)]' : 'border-b border-transparent bg-transparent',
         )}
         onKeyDown={(e) => e.key === 'Escape' && setMega(false)}
       >
@@ -110,23 +111,23 @@ export function Header() {
             <div onPointerEnter={openMega} onPointerLeave={closeMega} className="relative">
               <NavLink
                 to={to(paths.catalog)}
-                className={({ isActive }) => clsx('t-label inline-flex h-10 items-center gap-1.5 px-4 text-[11px] transition-colors', isActive || mega ? 'text-text' : 'text-muted hover:text-text')}
+                className={({ isActive }) => clsx('inline-flex h-11 items-center gap-1.5 px-4 text-[16px] font-medium transition-colors', isActive || mega ? 'text-text' : 'text-muted hover:text-text')}
                 aria-haspopup="true"
                 aria-expanded={mega}
                 onFocus={openMega}
               >
                 {t('nav.catalog')}
-                <svg width="9" height="6" viewBox="0 0 9 6" aria-hidden="true" className={clsx('transition-transform duration-300', mega && 'rotate-180')}>
+                <svg width="11" height="7" viewBox="0 0 9 6" aria-hidden="true" className={clsx('transition-transform duration-300', mega && 'rotate-180')}>
                   <path d="M1 1l3.5 3.5L8 1" stroke="currentColor" fill="none" strokeWidth="1.3" />
                 </svg>
               </NavLink>
             </div>
             {nav.map((n) => (
-              <NavLink key={n.to} to={to(n.to)} className={({ isActive }) => clsx('t-label relative inline-flex h-10 items-center px-4 text-[11px] transition-colors', isActive ? 'text-text' : 'text-muted hover:text-text')}>
+              <NavLink key={n.to} to={to(n.to)} className={({ isActive }) => clsx('relative inline-flex h-11 items-center px-4 text-[16px] font-medium transition-colors', isActive ? 'text-text' : 'text-muted hover:text-text')}>
                 {({ isActive }) => (
                   <>
                     {n.label}
-                    {isActive && <span className="absolute inset-x-4 bottom-1.5 h-px bg-accent" />}
+                    {isActive && <span className="absolute inset-x-4 bottom-1 h-[2px] bg-accent" />}
                   </>
                 )}
               </NavLink>
@@ -138,11 +139,10 @@ export function Header() {
               type="button"
               onClick={() => setPalette(true)}
               title={t('nav.search')}
-              className="hidden h-10 items-center gap-2 rounded-[2px] border border-line px-3 text-muted transition-colors hover:border-line-strong hover:text-text md:inline-flex"
+              className="hidden h-11 items-center gap-2 rounded-[4px] border border-line px-3.5 text-muted transition-colors hover:border-line-strong hover:text-text md:inline-flex"
             >
-              <Icon name="search" size={16} />
-              <span className="sr-only">{t('nav.search')}</span>
-              <kbd className="t-label text-[9.5px]">⌘K</kbd>
+              <Icon name="search" size={18} />
+              <span className="hidden text-[15px] xl:inline">{t('nav.search').split(' (')[0]}</span><span className="sr-only xl:hidden">{t('nav.search')}</span>
             </button>
             <ThemeToggle />
             <LangSwitcher className="hidden md:flex" />
@@ -158,7 +158,7 @@ export function Header() {
                   className="relative inline-flex h-10 items-center gap-2 rounded-[2px] border border-amber/50 px-3 text-amber transition-colors hover:bg-[rgba(255,178,36,0.08)]"
                 >
                   <Icon name="file" size={16} />
-                  <motion.span key={count} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="t-mono text-[12px]">
+                  <motion.span key={count} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="t-mono text-[14px]">
                     {count}
                   </motion.span>
                 </motion.button>
@@ -195,7 +195,7 @@ export function Header() {
             >
               <div className="container-x grid grid-cols-12 gap-8 py-8">
                 <div className="col-span-7">
-                  <p className="t-label mb-4 text-[10px] text-muted">{t('header.megaTitle')}</p>
+                  <p className="t-label mb-4 text-[13px] text-muted">{t('header.megaTitle')}</p>
                   <ul className="divide-y divide-line border-y border-line">
                     {categories.map((c) => (
                       <li key={c.slug}>
@@ -205,17 +205,17 @@ export function Header() {
                           onFocus={() => setHoverCat(c.slug)}
                           className="group/mi grid grid-cols-[48px_1fr_auto] items-center gap-4 py-3.5"
                         >
-                          <span className={clsx('t-mono text-[12px] transition-colors', hoverCat === c.slug ? 'text-accent' : 'text-muted')}>{c.index}</span>
+                          <span className={clsx('t-mono text-[14px] transition-colors', hoverCat === c.slug ? 'text-accent' : 'text-muted')}>{c.index}</span>
                           <span>
                             <span className="font-display block text-[26px] leading-none font-semibold uppercase transition-colors group-hover/mi:text-text">{t(`categories.${c.slug}.name`)}</span>
-                            <span className="mt-1 block text-[13px] text-muted">{t(`categories.${c.slug}.short`)}</span>
+                            <span className="mt-1 block text-[15px] text-muted">{t(`categories.${c.slug}.short`)}</span>
                           </span>
                           <Icon name="arrowRight" className={clsx('transition-all duration-500', hoverCat === c.slug ? 'translate-x-0 text-amber opacity-100' : '-translate-x-2 opacity-0')} />
                         </Link>
                       </li>
                     ))}
                   </ul>
-                  <Link to={to(paths.catalog)} className="t-label mt-5 inline-flex items-center gap-2 text-[11px] text-text hover:text-amber">
+                  <Link to={to(paths.catalog)} className="t-label mt-5 inline-flex items-center gap-2 text-[13px] text-text hover:text-amber">
                     {t('header.megaAll')} <Icon name="arrowRight" size={15} />
                   </Link>
                 </div>
@@ -223,8 +223,8 @@ export function Header() {
                   <div className="relative h-[340px] overflow-hidden rounded-[4px] border border-line bg-stage">
                     <ModelViewer key={preview.slug} product={preview} mode="card" hovered label={t(`categories.${hoverCat}.name`)} priority={3} rootMargin="0px" />
                     <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between p-4">
-                      <span className="t-label text-[10px] text-muted">{t('header.megaPreview')} · {preview.marking}</span>
-                      <span className="t-mono text-[11px] text-accent">{categories.find((c) => c.slug === hoverCat)?.spec}</span>
+                      <span className="t-label text-[13px] text-muted">{t('header.megaPreview')} · {preview.marking}</span>
+                      <span className="t-mono text-[13px] text-accent">{categories.find((c) => c.slug === hoverCat)?.spec}</span>
                     </div>
                   </div>
                 </div>

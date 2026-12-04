@@ -26,7 +26,7 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
   const explode = useExplode(0)
   const [finish, setFinish] = useState<Finish>('galvanized')
   const [ral, setRal] = useState('#C5C7C4')
-  const [hotspots, setHotspots] = useState(true)
+  const [hotspots, setHotspots] = useState(false)
   const [measure, setMeasure] = useState(false)
   const [rotate, setRotate] = useState(true)
   const [selected, setSelected] = useState<string | null>(null)
@@ -131,7 +131,7 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
         />
         {/* yuqori chap: marka */}
         <div className="pointer-events-none absolute top-4 left-4 flex flex-col gap-1">
-          <span className="t-label text-[10px] text-muted">{t(`categories.${product.category}.name`)}</span>
+          <span className="t-label text-[13px] text-muted">{t(`categories.${product.category}.name`)}</span>
           <span className="font-display text-2xl font-semibold tracking-wide text-text uppercase">{product.marking}</span>
         </div>
 
@@ -149,19 +149,19 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
             e.preventDefault()
           }}
         >
-          <IconButton icon="zoomIn" label={`${t('viewer.zoomIn')} (+)`} onClick={() => zoom.current?.(0.72)} size={38} />
-          <IconButton icon="zoomOut" label={`${t('viewer.zoomOut')} (−)`} onClick={() => zoom.current?.(1.38)} size={38} />
+          <IconButton icon="zoomIn" label={`${t('viewer.zoomIn')} (+)`} text={t('viewer.zoomIn')} onClick={() => zoom.current?.(0.72)} size={44} />
+          <IconButton icon="zoomOut" label={`${t('viewer.zoomOut')} (−)`} text={t('viewer.zoomOut')} onClick={() => zoom.current?.(1.38)} size={44} />
           {canFullscreen && (
-            <IconButton icon={fullscreen ? 'shrink' : 'expand'} label={`${fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} (F)`} active={fullscreen} aria-pressed={fullscreen} onClick={toggleFullscreen} size={38} />
+            <IconButton icon={fullscreen ? 'shrink' : 'expand'} label={`${fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} (F)`} text={fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} active={fullscreen} aria-pressed={fullscreen} onClick={toggleFullscreen} size={44} />
           )}
           <span aria-hidden="true" className="mx-1 my-0.5 h-px bg-line" />
-          <IconButton icon="explode" label={`${explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} (E)`} active={explode.target > 0.5} aria-pressed={explode.target > 0.5} onClick={() => explode.setTarget(explode.target > 0.5 ? 0 : 1)} size={38} />
-          <IconButton icon="target" label={`${t('viewer.hotspots')} (H)`} active={hotspots} aria-pressed={hotspots} onClick={() => setHotspots((v) => !v)} size={38} />
-          <IconButton icon="ruler" label={`${t('viewer.measure')} (M)`} active={measure} aria-pressed={measure} onClick={() => setMeasure((v) => !v)} size={38} />
-          <IconButton icon="palette" label={t('viewer.material')} active={popover === 'material'} aria-expanded={popover === 'material'} onClick={() => setPopover((p) => (p === 'material' ? null : 'material'))} size={38} />
-          <IconButton icon="download" label={`${t('viewer.drawing')} (D)`} active={popover === 'drawing'} aria-expanded={popover === 'drawing'} onClick={() => setPopover((p) => (p === 'drawing' ? null : 'drawing'))} size={38} />
-          <IconButton icon="rotate" label={t('viewer.autorotate')} active={rotate} aria-pressed={rotate} onClick={() => setRotate((v) => !v)} size={38} />
-          <IconButton icon="reset" label={`${t('viewer.reset')} (R)`} onClick={reset} size={38} />
+          <IconButton icon="explode" label={`${explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} (E)`} text={explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} active={explode.target > 0.5} aria-pressed={explode.target > 0.5} onClick={() => explode.setTarget(explode.target > 0.5 ? 0 : 1)} size={44} />
+          <IconButton icon="target" label={`${t('viewer.hotspots')} (H)`} text={t('viewer.hotspots')} active={hotspots} aria-pressed={hotspots} onClick={() => setHotspots((v) => !v)} size={44} />
+          <IconButton icon="ruler" label={`${t('viewer.measure')} (M)`} text={t('viewer.measure')} active={measure} aria-pressed={measure} onClick={() => setMeasure((v) => !v)} size={44} />
+          <IconButton icon="palette" label={t('viewer.material')} active={popover === 'material'} text={t('viewer.material')} aria-expanded={popover === 'material'} onClick={() => setPopover((p) => (p === 'material' ? null : 'material'))} size={44} />
+          <IconButton icon="download" label={`${t('viewer.drawing')} (D)`} text={t('viewer.drawing')} active={popover === 'drawing'} aria-expanded={popover === 'drawing'} onClick={() => setPopover((p) => (p === 'drawing' ? null : 'drawing'))} size={44} />
+          <IconButton icon="rotate" label={t('viewer.autorotate')} active={rotate} text={t('viewer.autorotate')} aria-pressed={rotate} onClick={() => setRotate((v) => !v)} size={44} />
+          <IconButton icon="reset" label={`${t('viewer.reset')} (R)`} text={t('viewer.reset')} onClick={reset} size={44} />
         </div>
 
         <AnimatePresence>
@@ -174,7 +174,7 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
               transition={{ duration: 0.3 }}
               className="glass absolute top-4 right-[60px] z-10 w-[min(320px,calc(100%-80px))] rounded-[2px] border border-line p-4"
             >
-              <p className="t-label mb-3 text-[10px] text-muted">{popover === 'material' ? t('viewer.material') : t('viewer.drawing')}</p>
+              <p className="t-label mb-3 text-[13px] text-muted">{popover === 'material' ? t('viewer.material') : t('viewer.drawing')}</p>
               {popover === 'material' ? (
                 <MaterialSwitcher
                   finish={finish}
@@ -186,10 +186,10 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
                 />
               ) : (
                 <div className="flex flex-col gap-2">
-                  <button type="button" onClick={() => void drawing.svg()} className="t-label flex items-center justify-between rounded-[2px] border border-line px-3 py-2.5 text-[10.5px] text-text hover:border-amber hover:text-amber">
+                  <button type="button" onClick={() => void drawing.svg()} className="t-label flex items-center justify-between rounded-[2px] border border-line px-3 py-2.5 text-[13px] text-text hover:border-amber hover:text-amber">
                     {t('viewer.downloadSvg')} <Icon name="download" size={15} />
                   </button>
-                  <button type="button" onClick={() => void drawing.png()} className="t-label flex items-center justify-between rounded-[2px] border border-line px-3 py-2.5 text-[10.5px] text-text hover:border-amber hover:text-amber">
+                  <button type="button" onClick={() => void drawing.png()} className="t-label flex items-center justify-between rounded-[2px] border border-line px-3 py-2.5 text-[13px] text-text hover:border-amber hover:text-amber">
                     {t('viewer.downloadPng')} <Icon name="download" size={15} />
                   </button>
                 </div>
@@ -213,25 +213,25 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
             >
               <div className="mb-3 flex items-start justify-between gap-3">
                 <div>
-                  <p className="t-label text-[10px] text-amber">{selectedKey?.toUpperCase()}</p>
+                  <p className="t-label text-[13px] text-amber">{selectedKey?.toUpperCase()}</p>
                   <h3 className="font-display mt-1 text-2xl leading-none font-semibold uppercase">{t(`parts.${partKey}.label`)}</h3>
                 </div>
                 <IconButton icon="close" label={t('common.close')} onClick={() => setSelected(null)} size={32} />
               </div>
-              <dl className="grid gap-2.5 text-[13.5px]">
+              <dl className="grid gap-2.5 text-[15px]">
                 <div>
-                  <dt className="t-label text-[10px] text-muted">{t('viewer.partFunction')}</dt>
+                  <dt className="t-label text-[13px] text-muted">{t('viewer.partFunction')}</dt>
                   <dd className="mt-0.5 text-text">{t(`parts.${partKey}.fn`)}</dd>
                 </div>
                 <div>
-                  <dt className="t-label text-[10px] text-muted">{t('viewer.partMaterial')}</dt>
+                  <dt className="t-label text-[13px] text-muted">{t('viewer.partMaterial')}</dt>
                   <dd className="mt-0.5 text-text">{t(`parts.${partKey}.material`)}</dd>
                 </div>
                 <div>
-                  <dt className="t-label text-[10px] text-muted">{t('viewer.partCoating')}</dt>
+                  <dt className="t-label text-[13px] text-muted">{t('viewer.partCoating')}</dt>
                   <dd className="mt-0.5 text-text">{t(`parts.${partKey}.coating`)}</dd>
                 </div>
-                <p className="mt-1 border-t border-line pt-3 text-[13px] leading-relaxed text-muted">{t(`parts.${partKey}.text`)}</p>
+                <p className="mt-1 border-t border-line pt-3 text-[15px] leading-relaxed text-muted">{t(`parts.${partKey}.text`)}</p>
               </dl>
             </motion.aside>
           )}
@@ -245,14 +245,14 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
         <AnimatePresence>
           {hint && (
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[rgb(var(--bg-rgb)/0.45)]">
-              <span className="t-label rounded-[2px] border border-line bg-surface px-4 py-3 text-[11px] text-text">{t('viewer.twoFinger')}</span>
+              <span className="t-label rounded-[2px] border border-line bg-surface px-4 py-3 text-[13px] text-text">{t('viewer.twoFinger')}</span>
             </motion.div>
           )}
         </AnimatePresence>
       </div>
-      <p className="t-label mt-3 hidden text-[10px] text-subtle lg:block">{t('viewer.keyboard')}</p>
+      <p className="t-label mt-3 hidden text-[13px] text-subtle lg:block">{t('viewer.keyboard')}</p>
       <details className="group mt-2">
-        <summary className="t-label inline-flex cursor-pointer items-center gap-2 py-2 text-[10.5px] text-muted hover:text-text">
+        <summary className="t-label inline-flex cursor-pointer items-center gap-2 py-2 text-[13px] text-muted hover:text-text">
           <Icon name="table" size={15} /> {t('viewer.a11yTable')}
         </summary>
         <SpecTable product={product} compact caption={t('viewer.a11yTable')} className="mt-2" />

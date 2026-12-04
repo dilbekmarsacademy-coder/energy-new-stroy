@@ -29,7 +29,7 @@ export function Hero() {
       mm.add('(min-width: 768px)', () => {
         const tl = gsap.timeline({
           defaults: { ease: 'none' },
-          scrollTrigger: { trigger: el, start: 'top top', end: '+=170%', scrub: 0.8, pin: true, anticipatePin: 1 },
+          scrollTrigger: { trigger: el, start: 'top top', end: '+=120%', scrub: 0.5, pin: true, anticipatePin: 1 },
         })
         tl.to(explode.current, { v: 1, duration: 0.5 }, 0.05)
           .to('[data-hero="l1"]', { yPercent: -30, opacity: 0, duration: 0.25 }, 0.02)
@@ -77,7 +77,7 @@ export function Hero() {
       <div aria-hidden="true" className="pointer-events-none absolute top-[18%] right-[4%] bottom-[14%] hidden w-6 flex-col items-center text-line-strong xl:flex">
         <span className="h-px w-3 bg-current" />
         <span className="w-px flex-1 bg-current" />
-        <span className="t-label my-3 rotate-180 text-[10px] text-muted [writing-mode:vertical-rl]">H = {product.heightH?.toFixed(1).replace('.', ',')} M · {product.marking}</span>
+        <span className="t-label my-3 rotate-180 text-[13px] text-muted [writing-mode:vertical-rl]">H = {product.heightH?.toFixed(1).replace('.', ',')} M · {product.marking}</span>
         <span className="w-px flex-1 bg-current" />
         <span className="h-px w-3 bg-current" />
       </div>
@@ -88,7 +88,7 @@ export function Hero() {
         <div data-hero="l1" className="max-w-[920px]">
           <SectionLabel tone="accent">{t('home.hero.label')}</SectionLabel>
           <RevealText id="hero-title" as="h1" text={t('home.hero.title')} className="t-display mt-6 text-balance" by="words" immediate play={preloaded} delay={0.15} />
-          <p className="t-label mt-8 max-w-[60ch] text-[11.5px] leading-relaxed text-muted">{t('home.hero.sub')}</p>
+          <p className="t-label mt-8 max-w-[60ch] text-[13px] leading-relaxed text-muted">{t('home.hero.sub')}</p>
           <p className="mt-5 hidden max-w-[48ch] text-[17px] text-text/80 md:block">{t('home.hero.lead')}</p>
           <div className="pointer-events-auto mt-10 flex flex-wrap gap-3">
             <ButtonLink to={to(paths.catalog)} size="lg" icon="arrowRight" magnetic>
@@ -110,7 +110,7 @@ export function Hero() {
       </div>
 
       <div data-hero="scroll" className="absolute bottom-6 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-3 md:flex" aria-hidden="true">
-        <span className="t-label text-[10px] text-muted">{t('home.hero.scroll')}</span>
+        <span className="t-label text-[13px] text-muted">{t('home.hero.scroll')}</span>
         <span className="relative block h-12 w-px overflow-hidden bg-line">
           <span className="absolute inset-x-0 top-0 h-1/2 animate-[scrollcue_1.8s_var(--ease-out)_infinite] bg-accent" />
         </span>

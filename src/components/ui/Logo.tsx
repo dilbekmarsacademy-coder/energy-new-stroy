@@ -22,7 +22,7 @@ export function Logo({ className, compact = false }: { className?: string; compa
       {!compact && (
         <span className="flex flex-col leading-none">
           <span className="font-display text-[19px] font-semibold tracking-[0.04em] uppercase">Energy New Stroy</span>
-          <span className="t-label mt-0.5 text-[9px] text-muted">Metall · LEP · 35–750 kV</span>
+          <span className="t-label mt-0.5 text-[12px] text-muted">Metall · LEP · 35–750 kV</span>
         </span>
       )}
     </span>
