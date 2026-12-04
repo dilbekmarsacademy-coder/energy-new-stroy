@@ -140,7 +140,8 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
           role="toolbar"
           aria-label={t('viewer.toolbar')}
           aria-orientation="vertical"
-          className="glass absolute top-4 right-4 z-10 flex flex-col gap-1 rounded-[2px] border border-line p-1"
+          className="glass absolute top-4 right-4 z-10 flex max-h-[calc(100%-96px)] flex-col gap-1 overflow-y-auto overscroll-contain rounded-[4px] border border-line p-1 [scrollbar-width:thin]"
+          data-lenis-prevent
           onKeyDown={(e) => {
             if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return
             const btns = Array.from(e.currentTarget.querySelectorAll<HTMLButtonElement>('button'))
@@ -149,19 +150,19 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
             e.preventDefault()
           }}
         >
-          <IconButton icon="zoomIn" label={`${t('viewer.zoomIn')} (+)`} text={t('viewer.zoomIn')} onClick={() => zoom.current?.(0.72)} size={44} />
-          <IconButton icon="zoomOut" label={`${t('viewer.zoomOut')} (−)`} text={t('viewer.zoomOut')} onClick={() => zoom.current?.(1.38)} size={44} />
+          <IconButton icon="zoomIn" label={`${t('viewer.zoomIn')} (+)`} onClick={() => zoom.current?.(0.72)} size={44} />
+          <IconButton icon="zoomOut" label={`${t('viewer.zoomOut')} (−)`} onClick={() => zoom.current?.(1.38)} size={44} />
           {canFullscreen && (
-            <IconButton icon={fullscreen ? 'shrink' : 'expand'} label={`${fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} (F)`} text={fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} active={fullscreen} aria-pressed={fullscreen} onClick={toggleFullscreen} size={44} />
+            <IconButton icon={fullscreen ? 'shrink' : 'expand'} label={`${fullscreen ? t('viewer.exitFullscreen') : t('viewer.fullscreen')} (F)`} active={fullscreen} aria-pressed={fullscreen} onClick={toggleFullscreen} size={44} />
           )}
           <span aria-hidden="true" className="mx-1 my-0.5 h-px bg-line" />
-          <IconButton icon="explode" label={`${explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} (E)`} text={explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} active={explode.target > 0.5} aria-pressed={explode.target > 0.5} onClick={() => explode.setTarget(explode.target > 0.5 ? 0 : 1)} size={44} />
-          <IconButton icon="target" label={`${t('viewer.hotspots')} (H)`} text={t('viewer.hotspots')} active={hotspots} aria-pressed={hotspots} onClick={() => setHotspots((v) => !v)} size={44} />
-          <IconButton icon="ruler" label={`${t('viewer.measure')} (M)`} text={t('viewer.measure')} active={measure} aria-pressed={measure} onClick={() => setMeasure((v) => !v)} size={44} />
-          <IconButton icon="palette" label={t('viewer.material')} active={popover === 'material'} text={t('viewer.material')} aria-expanded={popover === 'material'} onClick={() => setPopover((p) => (p === 'material' ? null : 'material'))} size={44} />
-          <IconButton icon="download" label={`${t('viewer.drawing')} (D)`} text={t('viewer.drawing')} active={popover === 'drawing'} aria-expanded={popover === 'drawing'} onClick={() => setPopover((p) => (p === 'drawing' ? null : 'drawing'))} size={44} />
-          <IconButton icon="rotate" label={t('viewer.autorotate')} active={rotate} text={t('viewer.autorotate')} aria-pressed={rotate} onClick={() => setRotate((v) => !v)} size={44} />
-          <IconButton icon="reset" label={`${t('viewer.reset')} (R)`} text={t('viewer.reset')} onClick={reset} size={44} />
+          <IconButton icon="explode" label={`${explode.target > 0.5 ? t('viewer.assemble') : t('viewer.explode')} (E)`} active={explode.target > 0.5} aria-pressed={explode.target > 0.5} onClick={() => explode.setTarget(explode.target > 0.5 ? 0 : 1)} size={44} />
+          <IconButton icon="target" label={`${t('viewer.hotspots')} (H)`} active={hotspots} aria-pressed={hotspots} onClick={() => setHotspots((v) => !v)} size={44} />
+          <IconButton icon="ruler" label={`${t('viewer.measure')} (M)`} active={measure} aria-pressed={measure} onClick={() => setMeasure((v) => !v)} size={44} />
+          <IconButton icon="palette" label={t('viewer.material')} active={popover === 'material'} aria-expanded={popover === 'material'} onClick={() => setPopover((p) => (p === 'material' ? null : 'material'))} size={44} />
+          <IconButton icon="download" label={`${t('viewer.drawing')} (D)`} active={popover === 'drawing'} aria-expanded={popover === 'drawing'} onClick={() => setPopover((p) => (p === 'drawing' ? null : 'drawing'))} size={44} />
+          <IconButton icon="rotate" label={t('viewer.autorotate')} active={rotate} aria-pressed={rotate} onClick={() => setRotate((v) => !v)} size={44} />
+          <IconButton icon="reset" label={`${t('viewer.reset')} (R)`} onClick={reset} size={44} />
         </div>
 
         <AnimatePresence>
@@ -172,7 +173,7 @@ export function ProductViewer({ product, className, priority = 2, onStats }: { p
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: 8 }}
               transition={{ duration: 0.3 }}
-              className="glass absolute top-4 right-[60px] z-10 w-[min(320px,calc(100%-80px))] rounded-[2px] border border-line p-4"
+              className="glass absolute top-4 right-[80px] z-10 w-[min(320px,calc(100%-100px))] rounded-[2px] border border-line p-4"
             >
               <p className="t-label mb-3 text-[13px] text-muted">{popover === 'material' ? t('viewer.material') : t('viewer.drawing')}</p>
               {popover === 'material' ? (
