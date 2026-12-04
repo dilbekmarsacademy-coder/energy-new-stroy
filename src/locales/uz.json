@@ -1,0 +1,817 @@
+{
+  "meta": {
+    "siteName": "ENERGY NEW STROY",
+    "legalName": "ООО «ENERGIYA NEW STROY»",
+    "titleSuffix": "ENERGY NEW STROY",
+    "home": {
+      "title": "Metall konstruksiyalar va LEP tayanchlari 35–750 kV",
+      "description": "ENERGY NEW STROY — metall konstruksiyalar, LEP tayanchlari 35–750 kV, yoritish tayanchlari va machtalar ishlab chiqaruvchisi. Issiq sinklash, metizlar bilan komplekt yetkazish."
+    },
+    "catalog": {
+      "title": "Katalog — LEP tayanchlari, metall konstruksiyalar, machtalar",
+      "description": "LEP tayanchlari 35–750 kV, metallokonstruksiyalar, piyodalar ko'priklari, yoritish tayanchlari va machtalar katalogi: parametrlar, 3D ko'rinish, texnik chizma."
+    },
+    "product": {
+      "title": "{{marking}} — {{category}}",
+      "description": "{{marking}}: {{summary}}. 3D model, texnik parametrlar va chizma. ENERGY NEW STROY."
+    },
+    "company": {
+      "title": "Kompaniya haqida",
+      "description": "ENERGY NEW STROY: ishlab chiqarish imkoniyatlari, yo'nalishlar, sifat nazorati va qadriyatlar."
+    },
+    "projects": {
+      "title": "Loyihalar",
+      "description": "ENERGY NEW STROY tomonidan tayyorlangan LEP tayanchlari, metall konstruksiyalar va ko'priklar loyihalari."
+    },
+    "contact": {
+      "title": "Aloqa",
+      "description": "Texnik so'rov yuboring: LEP tayanchlari, metall konstruksiyalar va yoritish tayanchlari bo'yicha tijoriy taklif."
+    },
+    "notFound": {
+      "title": "Sahifa topilmadi",
+      "description": "So'ralgan sahifa mavjud emas."
+    },
+    "dev": {
+      "title": "3D generatorlar galereyasi",
+      "description": "Ichki sinov sahifasi."
+    }
+  },
+  "common": {
+    "skip": "Asosiy kontentga o'tish",
+    "sendRequest": "So'rov yuborish",
+    "details": "Batafsil",
+    "back": "Orqaga",
+    "close": "Yopish",
+    "remove": "O'chirish",
+    "clear": "Tozalash",
+    "reset": "Filtrlarni tozalash",
+    "all": "Barchasi",
+    "loading": "Yuklanmoqda…",
+    "addToRequest": "So'rovga qo'shish",
+    "inRequest": "So'rovda",
+    "compare": "Taqqoslash",
+    "inCompare": "Taqqoslanmoqda",
+    "download": "Yuklab olish",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "unitM": "m",
+    "unitKg": "kg",
+    "unitKv": "kV",
+    "demoBadge": "Namuna ma'lumot",
+    "demoHint": "Qiymatlar tipik namunaviy ma'lumot. Aniq parametrlarni texnik bo'limdan so'rang.",
+    "verifiedBadge": "Katalog ma'lumoti",
+    "todo": "TODO_REPLACE",
+    "dash": "—",
+    "results_one": "{{count}} ta natija",
+    "results_other": "{{count}} ta natija",
+    "circuitsN": "{{count}} zanjir",
+    "scroll": "Pastga suring",
+    "offline": "Internet aloqasi yo'q. Sahifa keshlangan holatda ishlamoqda.",
+    "error": "Nimadir noto'g'ri ketdi",
+    "retry": "Qayta urinish"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "company": "Kompaniya",
+    "projects": "Loyihalar",
+    "contact": "Aloqa",
+    "menuOpen": "Menyuni ochish",
+    "menuClose": "Menyuni yopish",
+    "language": "Til",
+    "requestList": "So'rov ro'yxati: {{count}} ta mahsulot",
+    "search": "Qidiruv (Ctrl+K)",
+    "main": "Asosiy navigatsiya",
+    "themeLight": "Yorug' mavzuga o'tish",
+    "themeDark": "Qorong'u mavzuga o'tish"
+  },
+  "header": {
+    "megaTitle": "Katalog bo'limlari",
+    "megaAll": "Butun katalog",
+    "megaPreview": "Ko'rinish"
+  },
+  "footer": {
+    "tagline": "Po'latdan qurilgan kuch. Metall konstruksiyalar, LEP va yoritish tayanchlarini loyihalash, ishlab chiqarish va yetkazib berish.",
+    "contacts": "Kontaktlar",
+    "address": "Manzil: TODO_REPLACE",
+    "phone": "+998 (00) 000-00-00 — TODO_REPLACE",
+    "email": "info@TODO_REPLACE.uz",
+    "hours": "Du–Sha, 09:00–18:00",
+    "downloadPdf": "Katalog PDF",
+    "social": "Ijtimoiy tarmoqlar",
+    "navigation": "Navigatsiya",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "toTop": "Yuqoriga"
+  },
+  "categories": {
+    "metal-konstruksiyalar": {
+      "name": "Metallokonstruksiyalar",
+      "short": "Kolonna, balka, ferma, maydoncha, zinapoya",
+      "desc": "Sanoat va fuqarolik binolari uchun karkas elementlari: kolonnalar, balkalar, fermalar, texnologik maydonchalar va zinapoyalar."
+    },
+    "metall-kopriklar": {
+      "name": "Metall ko'priklar",
+      "short": "Piyodalar ko'priklari — ferma va arka",
+      "desc": "Ferma va arka tizimidagi metall piyodalar ko'priklari: oraliq qurilmalar, tayanchlar, to'siqlar bilan to'liq komplekt."
+    },
+    "lep-tayanchlari": {
+      "name": "LEP tayanchlari",
+      "short": "35–750 kV, oraliq va anker-burchak",
+      "desc": "35 dan 750 kV gacha bo'lgan elektr uzatish liniyalari uchun panjarali po'lat tayanchlar: oraliq, anker-burchak, o'tish va portal."
+    },
+    "yoritish-tayanchlari": {
+      "name": "Yoritish tayanchlari",
+      "short": "Magistral, dekorativ, park, high-mast, portallar",
+      "desc": "Magistral, dekorativ va park tayanchlari, high-mast, svetofor va yo'l belgisi portallari."
+    },
+    "machtalar": {
+      "name": "Machtalar",
+      "short": "H = 3–40 m, bo'limli quvur",
+      "desc": "Bo'limli quvurdan tayyorlangan machtalar H = 3–40 m: yoritish, chaqmoqdan himoya va aloqa uskunalari uchun."
+    }
+  },
+  "types": {
+    "oraliq": "Oraliq",
+    "anker-burchak": "Anker-burchak",
+    "otish": "O'tish",
+    "portal": "Portal",
+    "erkin": "Erkin turuvchi",
+    "uch-ustunli": "Uch ustunli",
+    "kolonna": "Kolonna",
+    "balka": "Balka",
+    "progon": "Progon",
+    "ferma": "Ferma",
+    "ploshadka": "Maydoncha",
+    "zinapoya": "Zinapoya",
+    "kompleks": "Murakkab konstruksiya",
+    "ferma-koprik": "Fermali ko'prik",
+    "arka-koprik": "Arkali ko'prik",
+    "magistral": "Magistral",
+    "dekorativ": "Dekorativ",
+    "park": "Park",
+    "high-mast": "High-mast",
+    "svetofor-portal": "Svetofor portali",
+    "belgi-portal": "Belgi portali",
+    "mast": "Machta"
+  },
+  "spec": {
+    "icingRegion": "Muz rayoni",
+    "windRegion": "Shamol rayoni",
+    "conductors": "Sim markasi",
+    "L": "Poydevor o'qlari bo'yicha o'lcham L",
+    "H": "Tayanch balandligi H",
+    "h": "Pastki traversagacha balandlik h",
+    "mass": "Sinklangan massa",
+    "project": "Tipik loyiha raqami",
+    "note": "Izoh",
+    "voltage": "Kuchlanish",
+    "circuits": "Zanjirlar soni",
+    "type": "Turi",
+    "traverse": "Traversa uzunligi",
+    "marking": "Marka",
+    "category": "Kategoriya",
+    "L_generic": "Asosiy o'lcham L",
+    "H_generic": "Balandlik H",
+    "L_bridge": "Oraliq (prolyot) L",
+    "H_bridge": "Umumiy balandlik H",
+    "L_beam": "Uzunlik L",
+    "H_beam": "Kesim balandligi H",
+    "mass_generic": "Massa",
+    "region": "rayon"
+  },
+  "parts": {
+    "foundation": {
+      "label": "Poydevor va ankerlar",
+      "fn": "Yukni poydevorga uzatadi, tayanchni ag'darilishdan saqlaydi.",
+      "material": "Beton, po'lat plita, ankerli boltlar",
+      "coating": "Plita va boltlar — issiq sink",
+      "text": "Flanes plita ankerli boltlar orqali beton tumbaga qotiriladi; boltlar gayka-kontrgayka bilan yetkaziladi."
+    },
+    "lowerSection": {
+      "label": "Pastki seksiya",
+      "fn": "Asosiy siquvchi va egiluvchi yuklarni qabul qiladi.",
+      "material": "Teng tokchali burchak profil, C255–C345",
+      "coating": "Issiq sink, GOST 9.307",
+      "text": "Eng keng seksiya: oyoqlar konus shaklida toraytiriladi, yuzalar K-simon bog'lovchilar bilan mustahkamlanadi."
+    },
+    "middleSection": {
+      "label": "O'rta seksiya",
+      "fn": "Tana bikrligini ta'minlaydi va yukni pastki seksiyaga uzatadi.",
+      "material": "Burchak profil, boltli birikmalar",
+      "coating": "Issiq sink",
+      "text": "X-simon diagonal bog'lovchilar va diafragmalar tana buralishiga qarshilik ko'rsatadi."
+    },
+    "upperSection": {
+      "label": "Yuqori seksiya",
+      "fn": "Traversalar va yer simi konsolini ko'taradi.",
+      "material": "Burchak profil, payvandlangan yoki boltli",
+      "coating": "Issiq yoki sovuq sink",
+      "text": "Traversalar biriktiriladigan zona; ayrim modellarda seksiya payvandlangan holda yetkaziladi."
+    },
+    "groundWire": {
+      "label": "Yer simi (tros) konsoli",
+      "fn": "Chaqmoqdan himoya trosini tutib turadi.",
+      "material": "Burchak profil, qisqich",
+      "coating": "Issiq sink",
+      "text": "Tayanchning eng yuqori nuqtasi; tros fazalar ustida himoya burchagini hosil qiladi."
+    },
+    "traverse": {
+      "label": "Traversa",
+      "fn": "Izolyator girlyandalarini tana o'qidan kerakli masofada ushlab turadi.",
+      "material": "Burchak profil, uchburchak ferma",
+      "coating": "Issiq sink",
+      "text": "Traversa uzunligi fazalar orasidagi izolyatsion masofa va sim tebranishini hisobga olib tanlanadi."
+    },
+    "insulators": {
+      "label": "Izolyator girlyandalari",
+      "fn": "Sim va tayanch orasidagi elektr izolyatsiyasini ta'minlaydi.",
+      "material": "Shisha/keramik disklar, armatura",
+      "coating": "—",
+      "text": "Disklar soni kuchlanishga bog'liq: 35 kV da ~4 ta, 750 kV da 30 tadan ortiq."
+    },
+    "guys": {
+      "label": "Ottyajkalar (troslar)",
+      "fn": "Portal ustunlarini bo'ylama va ko'ndalang yo'nalishda ushlab turadi.",
+      "material": "Po'lat arqon, tarang qurilmalar",
+      "coating": "Ruxlangan (sinklangan) tros",
+      "text": "Ottyajkalar ustunlarga tushadigan egilish momentini kamaytiradi va massani tejaydi."
+    },
+    "rigel": {
+      "label": "Rigel (ko'ndalang ferma)",
+      "fn": "Fazalarni ikki ustun orasida va tashqarisida ko'taradi.",
+      "material": "Fazoviy panjarali ferma",
+      "coating": "Issiq sink",
+      "text": "Rigel ikki ustunga sharnirli tayanadi; fazalar girlyandalari rigel ostiga osiladi."
+    },
+    "column": {
+      "label": "Ustun",
+      "fn": "Vertikal yukni poydevorga uzatadi.",
+      "material": "Panjarali yoki quvur ustun",
+      "coating": "Issiq sink yoki lak-bo'yoq",
+      "text": "Ustun kesimi yuk va balandlikka qarab hisoblanadi."
+    },
+    "flangeTop": {
+      "label": "Yuqori tokcha",
+      "fn": "Egilishda siqilish kuchlanishlarini qabul qiladi.",
+      "material": "List po'lat C255–C345",
+      "coating": "Lak-bo'yoq yoki issiq sink",
+      "text": "Tokchalar kengligi profil turiga (Б, Ш, К) qarab tanlanadi."
+    },
+    "flangeBottom": {
+      "label": "Pastki tokcha",
+      "fn": "Egilishda cho'zilish kuchlanishlarini qabul qiladi.",
+      "material": "List po'lat",
+      "coating": "Lak-bo'yoq yoki issiq sink",
+      "text": "Tayanch zonalarida qo'shimcha qovurg'alar o'rnatiladi."
+    },
+    "web": {
+      "label": "Devor (stenka)",
+      "fn": "Kesuvchi kuchlarni qabul qiladi.",
+      "material": "List po'lat",
+      "coating": "Lak-bo'yoq yoki issiq sink",
+      "text": "Devor qalinligi mahalliy turg'unlik shartidan tanlanadi."
+    },
+    "endPlates": {
+      "label": "Tores plitalari",
+      "fn": "Balkani kolonnaga boltli biriktirishni ta'minlaydi.",
+      "material": "List po'lat, yuqori mustahkam boltlar",
+      "coating": "Issiq sink",
+      "text": "Flanesli birikmalar montajni tezlashtiradi va payvandsiz yig'ishga imkon beradi."
+    },
+    "stiffeners": {
+      "label": "Qovurg'alar",
+      "fn": "Devorning mahalliy turg'unligini oshiradi.",
+      "material": "List po'lat",
+      "coating": "Lak-bo'yoq",
+      "text": "Qovurg'alar to'plangan yuklar va tayanch zonalarida joylashtiriladi."
+    },
+    "basePlate": {
+      "label": "Baza plitasi",
+      "fn": "Kolonnadan poydevorga bosimni taqsimlaydi.",
+      "material": "Qalin list po'lat",
+      "coating": "Issiq sink yoki grunt",
+      "text": "Plita qalinligi poydevorga tushadigan bosim bo'yicha hisoblanadi."
+    },
+    "anchorBolts": {
+      "label": "Ankerli boltlar",
+      "fn": "Kolonnani poydevorga mahkamlaydi.",
+      "material": "09G2S po'lat, gayka, shayba",
+      "coating": "Issiq sink",
+      "text": "Boltlar poydevorga konduktor yordamida aniq joylashtiriladi."
+    },
+    "shaft": {
+      "label": "Stvol (asosiy tana)",
+      "fn": "Asosiy vertikal va egilish yuklarini qabul qiladi.",
+      "material": "Ko'p qirrali yoki dumaloq quvur / qo'shtavr",
+      "coating": "Issiq sink, kerak bo'lsa bo'yoq",
+      "text": "Konussimon shakl og'irlikni kamaytirib, bikrlikni saqlaydi."
+    },
+    "ribs": {
+      "label": "Qovurg'a qotirmalar",
+      "fn": "Stvol va baza plitasi birikmasini kuchaytiradi.",
+      "material": "List po'lat",
+      "coating": "Issiq sink",
+      "text": "Payvandlangan qovurg'alar plita egilishini kamaytiradi."
+    },
+    "capPlate": {
+      "label": "Ustki plita",
+      "fn": "Ustki konstruksiyalarni biriktirish uchun.",
+      "material": "List po'lat",
+      "coating": "Issiq sink",
+      "text": "Fermalar yoki balkalar ustki plita orqali tayanadi."
+    },
+    "topChord": {
+      "label": "Yuqori belbog'",
+      "fn": "Fermadagi siqilish kuchlarini qabul qiladi.",
+      "material": "Quvur yoki egilgan profil",
+      "coating": "Lak-bo'yoq yoki issiq sink",
+      "text": "Ikki yuqori belbog' uchburchak kesimli fazoviy ferma hosil qiladi."
+    },
+    "bottomChord": {
+      "label": "Pastki belbog'",
+      "fn": "Fermadagi cho'zilish kuchlarini qabul qiladi.",
+      "material": "Quvur profil",
+      "coating": "Lak-bo'yoq yoki issiq sink",
+      "text": "Pastki belbog' tugunlari panjara diagonallari bilan bog'lanadi."
+    },
+    "lattice": {
+      "label": "Panjara",
+      "fn": "Belbog'lar orasida kesuvchi kuchlarni uzatadi.",
+      "material": "Quvur yoki burchak profil",
+      "coating": "Issiq sink yoki bo'yoq",
+      "text": "Warren tipidagi diagonallar material sarfini optimallashtiradi."
+    },
+    "supports": {
+      "label": "Tayanch qismlar",
+      "fn": "Konstruksiyani poydevorga o'rnatadi.",
+      "material": "Po'lat, beton",
+      "coating": "Issiq sink",
+      "text": "Tayanch tugunlari harorat deformatsiyalarini hisobga olib loyihalanadi."
+    },
+    "frame": {
+      "label": "Karkas balkalari",
+      "fn": "Pol yukini ustunlarga uzatadi.",
+      "material": "Shveller, qo'shtavr",
+      "coating": "Issiq sink yoki bo'yoq",
+      "text": "Asosiy va ikkilamchi balkalar panjarali polni ko'taradi."
+    },
+    "grating": {
+      "label": "Panjarali pol",
+      "fn": "Yurish yuzasi, sirpanishga qarshi.",
+      "material": "Elektropayvand reshetka",
+      "coating": "Issiq sink",
+      "text": "Reshetka suv va qor to'planmasligini ta'minlaydi."
+    },
+    "railing": {
+      "label": "To'siqlar",
+      "fn": "Odamlarni yiqilishdan himoya qiladi.",
+      "material": "Quvur, polosa",
+      "coating": "Issiq sink yoki bo'yoq",
+      "text": "Balandligi 1,1 m, oraliq tirgak va bort tasmasi bilan."
+    },
+    "stairs": {
+      "label": "Zinapoya",
+      "fn": "Maydonchaga xavfsiz chiqishni ta'minlaydi.",
+      "material": "Shveller kosouri, reshetkali pog'onalar",
+      "coating": "Issiq sink",
+      "text": "Qiyalik va pog'ona balandligi me'yorlarga mos."
+    },
+    "bracing": {
+      "label": "Bog'lovchilar",
+      "fn": "Karkasning bo'ylama bikrligini ta'minlaydi.",
+      "material": "Quvur yoki burchak profil",
+      "coating": "Issiq sink",
+      "text": "X-simon bog'lovchilar gorizontal yuklarni qabul qiladi."
+    },
+    "arches": {
+      "label": "Arkalar",
+      "fn": "Qoplama yukini tayanchlarga uzatadi.",
+      "material": "Egilgan quvur",
+      "coating": "Lak-bo'yoq",
+      "text": "Parabolik arkalar egilish momentini kamaytiradi."
+    },
+    "purlins": {
+      "label": "Bo'ylama elementlar",
+      "fn": "Arkalarni birlashtiradi.",
+      "material": "Quvur",
+      "coating": "Lak-bo'yoq",
+      "text": "Progonlar qoplama panellari uchun tayanch vazifasini bajaradi."
+    },
+    "gridshell": {
+      "label": "Gridshell to'ri",
+      "fn": "Qobiqning fazoviy bikrligini oshiradi.",
+      "material": "Quvur",
+      "coating": "Lak-bo'yoq",
+      "text": "Diagonal to'r qobiqni yagona fazoviy tizimga aylantiradi."
+    },
+    "deck": {
+      "label": "Ko'prik qoplamasi",
+      "fn": "Piyodalar harakati uchun yuzaning asosi.",
+      "material": "Ortotrop plita yoki beton",
+      "coating": "Gidroizolyatsiya, sirpanishga qarshi qoplama",
+      "text": "Qoplama ko'ndalang balkalarga tayanadi."
+    },
+    "piers": {
+      "label": "Oraliq tayanchlar",
+      "fn": "Oraliq qurilmani ko'taradi.",
+      "material": "Quvur ustunlar, rigel",
+      "coating": "Issiq sink yoki bo'yoq",
+      "text": "Tayanchlar yo'l gabaritini ta'minlovchi balandlikda o'rnatiladi."
+    },
+    "hangers": {
+      "label": "Osmalar",
+      "fn": "Qoplamani arkaga osib turadi.",
+      "material": "Po'lat tortqich",
+      "coating": "Issiq sink",
+      "text": "Osmalar yukni arkaga teng taqsimlaydi."
+    },
+    "crossBeams": {
+      "label": "Ko'ndalang balkalar",
+      "fn": "Qoplama yukini bosh fermalarga uzatadi.",
+      "material": "Qo'shtavr",
+      "coating": "Issiq sink yoki bo'yoq",
+      "text": "Har panelda bir ko'ndalang balka o'rnatiladi."
+    },
+    "bracket": {
+      "label": "Kronshteyn",
+      "fn": "Yoritgichni kerakli chiqish va burchakda ushlaydi.",
+      "material": "Egilgan quvur",
+      "coating": "Issiq sink, kerak bo'lsa RAL bo'yoq",
+      "text": "Chiqish uzunligi va qiyalik yo'l kengligiga qarab tanlanadi."
+    },
+    "luminaire": {
+      "label": "LED yoritgich",
+      "fn": "Yo'l yoki hududni yoritadi.",
+      "material": "Alyumin korpus, LED modul",
+      "coating": "Kukunli bo'yoq",
+      "text": "Yoritgich tayanch bilan alohida yetkaziladi; montaj adapteri komplektda."
+    },
+    "mastSection": {
+      "label": "Seksiya",
+      "fn": "Tayanch balandligini hosil qiladi.",
+      "material": "Ko'p qirrali yoki dumaloq quvur",
+      "coating": "Issiq sink",
+      "text": "Seksiyalar teleskopik yoki flanesli usulda biriktiriladi."
+    },
+    "crown": {
+      "label": "Yoritgichlar toji",
+      "fn": "Katta maydonlarni yoritish uchun yoritgichlarni ushlaydi.",
+      "material": "Halqa rama, LED projektorlar",
+      "coating": "Issiq sink",
+      "text": "Toj servis uchun pastga tushiriladigan qilib bajarilishi mumkin."
+    },
+    "signals": {
+      "label": "Svetoforlar / belgilar",
+      "fn": "Harakatni boshqarish vositalari.",
+      "material": "Korpus, LED seksiyalar, belgi paneli",
+      "coating": "Kukunli bo'yoq",
+      "text": "Biriktirish kronshteynlari portal fermasiga boltlar bilan qotiriladi."
+    },
+    "topFitting": {
+      "label": "Ustki armatura",
+      "fn": "Chaqmoqqaytargich yoki uskunani o'rnatish.",
+      "material": "Quvur, kronshteyn",
+      "coating": "Issiq sink",
+      "text": "Machta tepasiga yoritgich, antenna yoki chaqmoqqaytargich o'rnatiladi."
+    }
+  },
+  "viewer": {
+    "toolbar": "3D ko'rinishni boshqarish",
+    "explode": "Ajratish",
+    "assemble": "Yig'ish",
+    "explodeLevel": "Ajratish darajasi",
+    "hotspots": "Qismlar (hotspot)",
+    "measure": "O'lcham chiziqlari",
+    "material": "Material",
+    "galvanized": "Issiq sink",
+    "paint": "Bo'yoq",
+    "raw": "Xom po'lat",
+    "ralLabel": "RAL rangini tanlang",
+    "drawing": "Texnik chizma",
+    "downloadSvg": "SVG yuklab olish",
+    "downloadPng": "PNG yuklab olish",
+    "reset": "Ko'rinishni tiklash",
+    "autorotate": "Avto-aylanish",
+    "twoFinger": "Aylantirish uchun ikki barmoqdan foydalaning",
+    "loading": "Model generatsiya qilinmoqda",
+    "a11yTable": "Model parametrlari (matnli muqobil)",
+    "partFunction": "Vazifasi",
+    "partMaterial": "Materiali",
+    "partCoating": "Qoplamasi",
+    "keyboard": "Klaviatura: + / − — kattalashtirish, F — to'liq ekran, E — ajratish, M — o'lchamlar, H — qismlar, R — tiklash, D — chizma. Sichqonchaning o'ng tugmasi — surish",
+    "canvasLabel": "{{name}} 3D modeli. Sichqoncha bilan aylantiring, g'ildirak bilan yaqinlashtiring.",
+    "partOpen": "{{name}} haqida",
+    "drawingTitle": "Umumiy ko'rinish (fasad)",
+    "drawingSheet": "TEXNIK CHIZMA",
+    "drawingScale": "Masshtab: varaqqa moslangan",
+    "drawingNote": "Namuna chizma — avtomatik generatsiya qilingan. Ishlab chiqarish uchun KM/KMD chizmalarini so'rang.",
+    "drag": "DRAG",
+    "noWebgl": "Brauzeringiz WebGL'ni qo'llab-quvvatlamaydi — quyida model parametrlari jadvali keltirilgan.",
+    "zoomIn": "Kattalashtirish",
+    "zoomOut": "Kichraytirish",
+    "fullscreen": "To'liq ekran",
+    "exitFullscreen": "To'liq ekrandan chiqish"
+  },
+  "home": {
+    "hero": {
+      "label": "01 / ENERGY NEW STROY",
+      "title": "PO'LATDAN QURILGAN KUCH.",
+      "sub": "Metall konstruksiyalar · LEP tayanchlari 35–750 kV · Yoritish tayanchlari",
+      "lead": "Loyihalash, kesish, payvandlash va issiq sinklashdan tortib metizlar bilan komplekt yetkazib berishgacha — bitta ishlab chiqaruvchi.",
+      "ctaCatalog": "Katalogni ko'rish",
+      "ctaRequest": "Texnik so'rov yuborish",
+      "layer2Label": "SEKSIYA-SEKSIYA",
+      "layer2": "Har bir tayanch boltli seksiyalardan yig'iladi — transport va montaj uchun qulay.",
+      "layer3Label": "ANIQLIK",
+      "layer3": "Har bir element KMD chizmasi bo'yicha raqamlanadi va nazoratdan o'tadi.",
+      "scroll": "Scroll"
+    },
+    "stats": {
+      "label": "02 / RAQAMLARDA",
+      "experience": "Yillik tajriba",
+      "tonnage": "Tonna metall / yil",
+      "projects": "Bajarilgan loyihalar",
+      "models": "Katalogdagi modellar"
+    },
+    "categories": {
+      "label": "03 / KATALOG",
+      "title": "Besh yo'nalish. Bitta standart.",
+      "lead": "Har bir yo'nalish uchun tipik loyihalar, aniq parametrlar va buyurtma bo'yicha ishlab chiqarish."
+    },
+    "voltage": {
+      "label": "04 / KUCHLANISH",
+      "title": "35 dan 750 kV gacha",
+      "lead": "Kuchlanish sinfini tanlang — tayanch balandligi, traversa kengligi va izolyatorlar soni o'zgaradi.",
+      "selector": "Kuchlanish sinfi",
+      "human": "Odam 1,8 m",
+      "building": "9 qavatli bino ~30 m",
+      "typicalH": "Tipik H",
+      "typicalL": "Tipik L",
+      "typicalMass": "Tipik massa",
+      "discs": "Izolyator disklari",
+      "open": "Modelni ochish",
+      "notes": {
+        "35": "Tarqatish tarmoqlari va tog'li hududlar uchun yengil tayanchlar. Bir yoki ikki zanjir.",
+        "110": "Hududiy tarmoqlarning asosiy sinfi: oraliq tayanchlar, anker-burchak va o'tish tayanchlari.",
+        "220": "Tizimlararo liniyalar; ko'pincha ikki zanjirli 'bochka' tipidagi tayanchlar.",
+        "330": "Magistral liniyalar: gorizontal fazalar joylashuvi, simlar razshepleniyasi (2 sim).",
+        "500": "Erkin turuvchi 'ryumka' va portal tayanchlar, V-simon girlyandalar, 3 simli fazalar.",
+        "750": "O'ta yuqori kuchlanish: portal va uch ustunli tayanchlar, faza 4–5 simga bo'lingan."
+      }
+    },
+    "configurator": {
+      "label": "05 / KONFIGURATOR",
+      "title": "LEP tayanchini tanlang",
+      "lead": "Filtrlar bo'yicha mos modellarni toping, 3D ko'rinishda tekshiring va so'rovga qo'shing.",
+      "filters": "Filtrlar",
+      "voltage": "Kuchlanish",
+      "circuits": "Zanjirlar",
+      "type": "Tip",
+      "icing": "Muz rayoni",
+      "wind": "Shamol rayoni",
+      "any": "Har qanday",
+      "empty": "Bu filtrlarga mos model topilmadi. Filtrlarni yumshating yoki buyurtma bo'yicha ishlab chiqarishni so'rang.",
+      "selected": "Tanlangan model",
+      "openProduct": "Mahsulot sahifasi"
+    },
+    "process": {
+      "label": "06 / JARAYON",
+      "title": "Chizmadan obyektgacha",
+      "steps": [
+        {
+          "title": "Loyihalash",
+          "text": "Tipik loyiha yoki texnik topshiriq asosida KM/KMD chizmalari, yuk hisob-kitoblari va spetsifikatsiya."
+        },
+        {
+          "title": "Kesish",
+          "text": "Profil va list metallni CNC uskunalarida kesish, teshik ochish va markirovkalash."
+        },
+        {
+          "title": "Payvandlash",
+          "text": "Sertifikatlangan payvandchilar tomonidan yig'ish va payvandlash, chok sifatini nazorat qilish."
+        },
+        {
+          "title": "Issiq sinklash",
+          "text": "GOST 9.307 bo'yicha issiq rux qoplama — korroziyadan uzoq muddatli himoya. Talab bo'yicha lak-bo'yoq."
+        },
+        {
+          "title": "Nazorat va yetkazish",
+          "text": "Geometriya va qoplama qalinligini nazorat qilish, metizlar bilan komplekt qadoqlash va obyektga yetkazish."
+        }
+      ]
+    },
+    "projects": {
+      "label": "07 / LOYIHALAR",
+      "title": "Obyektlar",
+      "lead": "Haqiqiy fotosuratlar tez orada qo'shiladi.",
+      "frame": "Kadr",
+      "all": "Barcha loyihalar"
+    },
+    "trust": {
+      "label": "08 / ISHONCH",
+      "title": "Standartlar va qoplama",
+      "standards": "Standartlar va sertifikatlar",
+      "partners": "Hamkorlar",
+      "partner": "Hamkor",
+      "cert": "Sertifikat",
+      "coatingTitle": "Qoplama turlari",
+      "hot": {
+        "title": "Issiq sinklash",
+        "text": "Erigan ruxga botirish (GOST 9.307): 80–120 mkm qatlam, yashirin bo'shliqlarda ham himoya, xizmat muddati 50 yilgacha."
+      },
+      "paint": {
+        "title": "Lak-bo'yoq",
+        "text": "Grunt + emal tizimi, RAL katalogi bo'yicha istalgan rang; shahar muhiti va dekorativ obyektlar uchun."
+      }
+    },
+    "cta": {
+      "label": "09 / SO'ROV",
+      "title": "Loyihangiz uchun tayanch kerakmi?",
+      "lead": "Texnik topshiriq yoki tipik loyiha raqamini yuboring — muhandislarimiz tijoriy taklif tayyorlaydi. Katalogda yo'q mahsulot buyurtma bo'yicha ishlab chiqariladi."
+    }
+  },
+  "form": {
+    "title": "Texnik so'rov",
+    "name": "Ism",
+    "namePh": "Ismingiz",
+    "company": "Kompaniya",
+    "companyPh": "Kompaniya nomi (ixtiyoriy)",
+    "phone": "Telefon",
+    "phonePh": "+998 90 123 45 67",
+    "product": "Mahsulot yoki kuchlanish",
+    "productPh": "Tanlang",
+    "productOther": "Boshqa / buyurtma bo'yicha",
+    "message": "Xabar",
+    "messagePh": "Miqdor, muddat, obyekt joylashuvi, texnik talablar…",
+    "file": "Texnik topshiriq (TZ)",
+    "fileHint": "PDF, DWG, DOCX, XLSX yoki ZIP, 20 MB gacha",
+    "fileChoose": "Fayl tanlash",
+    "fileRemove": "Faylni olib tashlash",
+    "requestItems": "So'rov ro'yxatidagi mahsulotlar",
+    "submit": "So'rov yuborish",
+    "sending": "Yuborilmoqda…",
+    "successTitle": "So'rov qabul qilindi",
+    "successText": "Rahmat! Muhandislarimiz ish vaqtida siz bilan bog'lanadi.",
+    "another": "Yangi so'rov",
+    "privacy": "Yuborish orqali siz ma'lumotlaringizni so'rovni ko'rib chiqish uchun qayta ishlashga rozilik bildirasiz.",
+    "errors": {
+      "name": "Ismni kiriting (kamida 2 ta harf).",
+      "phone": "Telefon raqamini to'liq kiriting, masalan: +998 90 123 45 67.",
+      "product": "Mahsulot yoki kuchlanish sinfini tanlang.",
+      "message": "Xabar 2000 belgidan oshmasin.",
+      "fileSize": "Fayl hajmi 20 MB dan oshmasligi kerak.",
+      "fileType": "Ruxsat etilgan formatlar: PDF, DWG, DOCX, XLSX, ZIP."
+    }
+  },
+  "catalog": {
+    "label": "KATALOG",
+    "title": "Katalog",
+    "lead": "Parametrlar bo'yicha filtrlang, 3D ko'rinishni tekshiring, taqqoslang va so'rovga qo'shing.",
+    "search": "Qidiruv",
+    "searchPh": "Marka yoki nom, masalan ПС110-5",
+    "filters": "Filtrlar",
+    "showFilters": "Filtrlarni ko'rsatish",
+    "hideFilters": "Filtrlarni yopish",
+    "height": "Balandlik H, m",
+    "mass": "Massa, kg",
+    "view": "Ko'rinish",
+    "grid": "Panjara",
+    "list": "Ro'yxat",
+    "emptyTitle": "Mos model topilmadi",
+    "emptyText": "Filtrlarni o'zgartiring yoki buyurtma bo'yicha ishlab chiqarish uchun so'rov yuboring.",
+    "min": "min",
+    "max": "max",
+    "allCategories": "Barcha kategoriyalar"
+  },
+  "product": {
+    "breadcrumbs": "Navigatsiya zanjiri",
+    "specTitle": "Texnik parametrlar",
+    "description": "Tavsif",
+    "coatings": "Qoplama turlari",
+    "similar": "O'xshash modellar",
+    "downloadDrawing": "Texnik chizmani yuklab olish",
+    "autoLep": "{{marking}} — {{voltage}} kV kuchlanishli, {{circuits}} zanjirli {{type}} tayanch. Panjarali po'lat konstruksiya boltli seksiyalardan yig'iladi, issiq sink bilan qoplanadi va metizlar bilan komplekt yetkaziladi.",
+    "autoGeneric": "{{marking}} — {{type}} ({{category}}). Chizma yoki tipik loyiha asosida tayyorlanadi; qoplama — issiq sink yoki lak-bo'yoq, metizlar bilan komplekt yetkaziladi.",
+    "customNote": "Katalogda yo'q parametrlar bo'yicha buyurtma asosida ishlab chiqarish mumkin.",
+    "notFound": "Mahsulot topilmadi"
+  },
+  "company": {
+    "label": "KOMPANIYA",
+    "title": "Metallda muhandislik",
+    "lead": "ENERGY NEW STROY (ООО «ENERGIYA NEW STROY») — O'zbekistondagi metall konstruksiyalar va LEP tayanchlari ishlab chiqaruvchisi. Loyihalashdan obyektga yetkazishgacha bo'lgan to'liq siklni bitta jamoa nazorat qiladi.",
+    "capTitle": "Ishlab chiqarish imkoniyatlari",
+    "caps": [
+      {
+        "k": "TODO_REPLACE",
+        "v": "Ishlab chiqarish maydoni, m²"
+      },
+      {
+        "k": "TODO_REPLACE",
+        "v": "Yillik quvvat, t"
+      },
+      {
+        "k": "GOST 9.307",
+        "v": "Issiq sinklash"
+      },
+      {
+        "k": "CNC",
+        "v": "Kesish va teshik ochish"
+      }
+    ],
+    "dirTitle": "Yo'nalishlar",
+    "valuesTitle": "Qadriyatlar",
+    "values": [
+      {
+        "title": "Aniqlik",
+        "text": "Har bir element chizma bo'yicha raqamlanadi va o'lchov nazoratidan o'tadi."
+      },
+      {
+        "title": "Mas'uliyat",
+        "text": "Muddat va sifat — shartnomaning asosiy bandlari."
+      },
+      {
+        "title": "Ochiqlik",
+        "text": "Mijoz ishlab chiqarishning har bir bosqichini nazorat qilishi mumkin."
+      },
+      {
+        "title": "Uzoq muddat",
+        "text": "Issiq sink qoplama o'nlab yillar xizmat qiladi."
+      }
+    ],
+    "teamTitle": "Jamoa",
+    "teamMember": "Mutaxassis",
+    "teamRole": "Lavozim — TODO_REPLACE",
+    "certTitle": "Sertifikatlar",
+    "certItem": "Sertifikat — TODO_REPLACE"
+  },
+  "projectsPage": {
+    "label": "LOYIHALAR",
+    "title": "Loyihalar",
+    "lead": "Kategoriya bo'yicha filtrlang. Haqiqiy fotosuratlar va obyekt ma'lumotlari keyinroq qo'shiladi.",
+    "item": "Loyiha {{n}}",
+    "placeholder": "Obyekt nomi — TODO_REPLACE",
+    "location": "Joylashuv — TODO_REPLACE",
+    "year": "Yil — TODO_REPLACE"
+  },
+  "contact": {
+    "label": "ALOQA",
+    "title": "Bog'laning",
+    "lead": "So'rov yuboring yoki qo'ng'iroq qiling. Tijoriy taklif odatda 1–3 ish kunida tayyorlanadi.",
+    "details": "Rekvizitlar",
+    "hours": "Ish vaqti",
+    "hoursValue": "Dushanba–Shanba: 09:00–18:00",
+    "map": "Xarita (statik joy belgisi)",
+    "mapPin": "Ishlab chiqarish — TODO_REPLACE"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Tayanch topilmadi",
+    "text": "Bu manzilda hech narsa qurilmagan. Ehtimol, havola eskirgan yoki noto'g'ri kiritilgan.",
+    "home": "Bosh sahifaga qaytish",
+    "catalog": "Katalogga o'tish"
+  },
+  "drawer": {
+    "title": "So'rov ro'yxati",
+    "empty": "Ro'yxat bo'sh",
+    "emptyText": "Katalogdan modellarni qo'shing — so'rov formasi avtomatik to'ldiriladi.",
+    "qty": "Miqdor",
+    "decrease": "Kamaytirish",
+    "increase": "Ko'paytirish",
+    "send": "So'rov yuborish",
+    "toCatalog": "Katalogga o'tish",
+    "count_one": "{{count}} ta mahsulot",
+    "count_other": "{{count}} ta mahsulot"
+  },
+  "compare": {
+    "title": "Modellarni taqqoslash",
+    "empty": "Taqqoslash uchun 2–3 ta model tanlang.",
+    "diffHint": "Farq qiluvchi qiymatlar amber rangda belgilangan.",
+    "open": "Taqqoslash ({{count}})",
+    "parameter": "Parametr"
+  },
+  "palette": {
+    "label": "Buyruqlar paneli",
+    "placeholder": "Sahifa yoki model qidiring…",
+    "pages": "Sahifalar",
+    "models": "Modellar",
+    "empty": "Hech narsa topilmadi",
+    "hint": "↑↓ tanlash · Enter ochish · Esc yopish"
+  },
+  "toast": {
+    "added": "So'rovga qo'shildi",
+    "removed": "So'rovdan olib tashlandi",
+    "compareAdded": "Taqqoslashga qo'shildi",
+    "compareRemoved": "Taqqoslashdan olib tashlandi",
+    "compareFull": "Ko'pi bilan 3 ta model taqqoslanadi",
+    "sent": "So'rov yuborildi",
+    "drawing": "Chizma yuklab olindi"
+  },
+  "preloader": {
+    "skip": "O'tkazib yuborish",
+    "loading": "Yuklanmoqda"
+  },
+  "dev": {
+    "title": "3D generatorlar galereyasi",
+    "lead": "Ichki sinov sahifasi: barcha generatorlar, ajratish, hotspot, o'lcham va material boshqaruvlari."
+  }
+}

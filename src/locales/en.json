@@ -1,0 +1,817 @@
+{
+  "meta": {
+    "siteName": "ENERGY NEW STROY",
+    "legalName": "ENERGIYA NEW STROY LLC",
+    "titleSuffix": "ENERGY NEW STROY",
+    "home": {
+      "title": "Steel structures and 35–750 kV transmission towers",
+      "description": "ENERGY NEW STROY manufactures steel structures, 35–750 kV transmission towers, lighting poles and masts. Hot-dip galvanizing, complete delivery with fasteners."
+    },
+    "catalog": {
+      "title": "Catalog — transmission towers, steel structures, masts",
+      "description": "Catalog of 35–750 kV transmission towers, steel structures, pedestrian bridges, lighting poles and masts: parameters, 3D view, technical drawing."
+    },
+    "product": {
+      "title": "{{marking}} — {{category}}",
+      "description": "{{marking}}: {{summary}}. 3D model, technical parameters and drawing. ENERGY NEW STROY."
+    },
+    "company": {
+      "title": "About the company",
+      "description": "ENERGY NEW STROY: production capabilities, product lines, quality control and values."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Projects by ENERGY NEW STROY: transmission towers, steel structures and bridges."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Send a technical inquiry: quotation for transmission towers, steel structures and lighting poles."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The requested page does not exist."
+    },
+    "dev": {
+      "title": "3D generator gallery",
+      "description": "Internal test page."
+    }
+  },
+  "common": {
+    "skip": "Skip to main content",
+    "sendRequest": "Send inquiry",
+    "details": "Details",
+    "back": "Back",
+    "close": "Close",
+    "remove": "Remove",
+    "clear": "Clear",
+    "reset": "Reset filters",
+    "all": "All",
+    "loading": "Loading…",
+    "addToRequest": "Add to inquiry",
+    "inRequest": "In inquiry",
+    "compare": "Compare",
+    "inCompare": "Comparing",
+    "download": "Download",
+    "prev": "Previous",
+    "next": "Next",
+    "unitM": "m",
+    "unitKg": "kg",
+    "unitKv": "kV",
+    "demoBadge": "Sample data",
+    "demoHint": "Values are typical sample data. Request exact parameters from our engineering team.",
+    "verifiedBadge": "Catalog data",
+    "todo": "TODO_REPLACE",
+    "dash": "—",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "circuitsN": "{{count}} circuit",
+    "scroll": "Scroll down",
+    "offline": "You are offline. The page is running from cache.",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "company": "Company",
+    "projects": "Projects",
+    "contact": "Contact",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "language": "Language",
+    "requestList": "Inquiry list: {{count}} items",
+    "search": "Search (Ctrl+K)",
+    "main": "Main navigation",
+    "themeLight": "Switch to light theme",
+    "themeDark": "Switch to dark theme"
+  },
+  "header": {
+    "megaTitle": "Catalog sections",
+    "megaAll": "Full catalog",
+    "megaPreview": "Preview"
+  },
+  "footer": {
+    "tagline": "Strength built from steel. Design, manufacturing and delivery of steel structures, transmission towers and lighting poles.",
+    "contacts": "Contacts",
+    "address": "Address: TODO_REPLACE",
+    "phone": "+998 (00) 000-00-00 — TODO_REPLACE",
+    "email": "info@TODO_REPLACE.uz",
+    "hours": "Mon–Sat, 09:00–18:00",
+    "downloadPdf": "Catalog PDF",
+    "social": "Social media",
+    "navigation": "Navigation",
+    "rights": "All rights reserved.",
+    "toTop": "Back to top"
+  },
+  "categories": {
+    "metal-konstruksiyalar": {
+      "name": "Steel structures",
+      "short": "Columns, beams, trusses, platforms, stairs",
+      "desc": "Frame elements for industrial and civil buildings: columns, beams, trusses, process platforms and stairs."
+    },
+    "metall-kopriklar": {
+      "name": "Steel bridges",
+      "short": "Pedestrian bridges — truss and arch",
+      "desc": "Steel pedestrian bridges of truss and arch systems: spans, piers and railings as a complete set."
+    },
+    "lep-tayanchlari": {
+      "name": "Transmission towers",
+      "short": "35–750 kV, suspension and angle-tension",
+      "desc": "Lattice steel towers for 35–750 kV power lines: suspension, angle-tension, crossing and portal."
+    },
+    "yoritish-tayanchlari": {
+      "name": "Lighting poles",
+      "short": "Street, decorative, park, high-mast, gantries",
+      "desc": "Street, decorative and park poles, high-masts, traffic signal and sign gantries."
+    },
+    "machtalar": {
+      "name": "Masts",
+      "short": "H = 3–40 m, sectional tube",
+      "desc": "Sectional tubular masts H = 3–40 m for lighting, lightning protection and telecom equipment."
+    }
+  },
+  "types": {
+    "oraliq": "Suspension",
+    "anker-burchak": "Angle-tension",
+    "otish": "Crossing",
+    "portal": "Portal (guyed)",
+    "erkin": "Self-supporting",
+    "uch-ustunli": "Three-column",
+    "kolonna": "Column",
+    "balka": "Beam",
+    "progon": "Purlin",
+    "ferma": "Truss",
+    "ploshadka": "Platform",
+    "zinapoya": "Stair",
+    "kompleks": "Complex structure",
+    "ferma-koprik": "Truss bridge",
+    "arka-koprik": "Arch bridge",
+    "magistral": "Street",
+    "dekorativ": "Decorative",
+    "park": "Park",
+    "high-mast": "High-mast",
+    "svetofor-portal": "Signal gantry",
+    "belgi-portal": "Sign gantry",
+    "mast": "Mast"
+  },
+  "spec": {
+    "icingRegion": "Ice load region",
+    "windRegion": "Wind region",
+    "conductors": "Conductor type",
+    "L": "Foundation axes size L",
+    "H": "Tower height H",
+    "h": "Height to lower crossarm h",
+    "mass": "Galvanized mass",
+    "project": "Standard design No.",
+    "note": "Note",
+    "voltage": "Voltage",
+    "circuits": "Circuits",
+    "type": "Type",
+    "traverse": "Crossarm length",
+    "marking": "Designation",
+    "category": "Category",
+    "L_generic": "Main dimension L",
+    "H_generic": "Height H",
+    "L_bridge": "Span L",
+    "H_bridge": "Overall height H",
+    "L_beam": "Length L",
+    "H_beam": "Section depth H",
+    "mass_generic": "Mass",
+    "region": "region"
+  },
+  "parts": {
+    "foundation": {
+      "label": "Foundation & anchors",
+      "fn": "Transfers loads to the foundation and resists overturning.",
+      "material": "Concrete, steel base plate, anchor bolts",
+      "coating": "Plate and bolts — hot-dip galvanized",
+      "text": "The base plate is fixed to the concrete pad with anchor bolts supplied with nut and lock nut."
+    },
+    "lowerSection": {
+      "label": "Lower section",
+      "fn": "Takes the main compression and bending loads.",
+      "material": "Equal-leg angle, S255–S345",
+      "coating": "Hot-dip galvanized, GOST 9.307",
+      "text": "The widest section: legs taper conically, faces are braced with K-pattern members."
+    },
+    "middleSection": {
+      "label": "Middle section",
+      "fn": "Provides body stiffness and transfers loads downward.",
+      "material": "Angle sections, bolted joints",
+      "coating": "Hot-dip zinc",
+      "text": "X-bracing and diaphragms resist torsion of the body."
+    },
+    "upperSection": {
+      "label": "Upper section",
+      "fn": "Carries the crossarms and earth-wire peak.",
+      "material": "Angle sections, welded or bolted",
+      "coating": "Hot or cold zinc",
+      "text": "Crossarm attachment zone; in some models the section is supplied welded."
+    },
+    "groundWire": {
+      "label": "Earth-wire peak",
+      "fn": "Holds the overhead shield wire.",
+      "material": "Angle sections, clamp",
+      "coating": "Hot-dip zinc",
+      "text": "The highest point of the tower; the shield wire forms a protection angle above the phases."
+    },
+    "traverse": {
+      "label": "Crossarm",
+      "fn": "Holds insulator strings at the required distance from the body.",
+      "material": "Angle sections, triangular truss",
+      "coating": "Hot-dip zinc",
+      "text": "Crossarm length is chosen for insulation clearances and conductor galloping."
+    },
+    "insulators": {
+      "label": "Insulator strings",
+      "fn": "Electrically isolate the conductor from the tower.",
+      "material": "Glass/porcelain discs, fittings",
+      "coating": "—",
+      "text": "The number of discs depends on voltage: ~4 at 35 kV, more than 30 at 750 kV."
+    },
+    "guys": {
+      "label": "Guy wires",
+      "fn": "Stabilize portal legs longitudinally and transversely.",
+      "material": "Steel wire rope, tensioners",
+      "coating": "Galvanized rope",
+      "text": "Guys reduce bending in the legs and save steel."
+    },
+    "rigel": {
+      "label": "Crossbeam",
+      "fn": "Carries the phases between and outside the legs.",
+      "material": "Spatial lattice truss",
+      "coating": "Hot-dip zinc",
+      "text": "The crossbeam is pinned on two legs; phase strings hang below it."
+    },
+    "column": {
+      "label": "Leg / column",
+      "fn": "Transfers vertical loads to the foundation.",
+      "material": "Lattice or tubular column",
+      "coating": "Hot-dip zinc or paint",
+      "text": "The column section is designed for load and height."
+    },
+    "flangeTop": {
+      "label": "Top flange",
+      "fn": "Takes compressive stresses in bending.",
+      "material": "Steel plate S255–S345",
+      "coating": "Paint or hot-dip zinc",
+      "text": "Flange width depends on the profile type (B, W, K)."
+    },
+    "flangeBottom": {
+      "label": "Bottom flange",
+      "fn": "Takes tensile stresses in bending.",
+      "material": "Steel plate",
+      "coating": "Paint or hot-dip zinc",
+      "text": "Additional stiffeners are installed in support zones."
+    },
+    "web": {
+      "label": "Web",
+      "fn": "Takes shear forces.",
+      "material": "Steel plate",
+      "coating": "Paint or hot-dip zinc",
+      "text": "Web thickness is governed by local stability."
+    },
+    "endPlates": {
+      "label": "End plates",
+      "fn": "Provide bolted beam-to-column connection.",
+      "material": "Plate, high-strength bolts",
+      "coating": "Hot-dip zinc",
+      "text": "Flanged connections speed up erection without site welding."
+    },
+    "stiffeners": {
+      "label": "Stiffeners",
+      "fn": "Increase local web stability.",
+      "material": "Steel plate",
+      "coating": "Paint",
+      "text": "Placed at concentrated loads and supports."
+    },
+    "basePlate": {
+      "label": "Base plate",
+      "fn": "Spreads column pressure onto the foundation.",
+      "material": "Heavy plate",
+      "coating": "Hot-dip zinc or primer",
+      "text": "Plate thickness is designed for bearing pressure."
+    },
+    "anchorBolts": {
+      "label": "Anchor bolts",
+      "fn": "Fix the column to the foundation.",
+      "material": "09G2S steel, nuts, washers",
+      "coating": "Hot-dip zinc",
+      "text": "Bolts are set in the foundation with a template."
+    },
+    "shaft": {
+      "label": "Shaft",
+      "fn": "Takes the main vertical and bending loads.",
+      "material": "Polygonal or round tube / I-section",
+      "coating": "Hot-dip zinc, paint if required",
+      "text": "The tapered shape reduces weight while keeping stiffness."
+    },
+    "ribs": {
+      "label": "Base gussets",
+      "fn": "Strengthen the shaft-to-plate joint.",
+      "material": "Steel plate",
+      "coating": "Hot-dip zinc",
+      "text": "Welded gussets reduce plate bending."
+    },
+    "capPlate": {
+      "label": "Cap plate",
+      "fn": "Supports structures above.",
+      "material": "Steel plate",
+      "coating": "Hot-dip zinc",
+      "text": "Trusses and beams bear on the cap plate."
+    },
+    "topChord": {
+      "label": "Top chord",
+      "fn": "Takes compression in the truss.",
+      "material": "Tube or cold-formed section",
+      "coating": "Paint or hot-dip zinc",
+      "text": "Two top chords form a triangular spatial truss."
+    },
+    "bottomChord": {
+      "label": "Bottom chord",
+      "fn": "Takes tension in the truss.",
+      "material": "Tubular section",
+      "coating": "Paint or hot-dip zinc",
+      "text": "Bottom chord nodes are connected by web diagonals."
+    },
+    "lattice": {
+      "label": "Web lattice",
+      "fn": "Transfers shear between the chords.",
+      "material": "Tube or angle",
+      "coating": "Hot-dip zinc or paint",
+      "text": "Warren-type diagonals optimize steel consumption."
+    },
+    "supports": {
+      "label": "Bearings",
+      "fn": "Seat the structure on its foundation.",
+      "material": "Steel, concrete",
+      "coating": "Hot-dip zinc",
+      "text": "Bearings are designed for thermal movement."
+    },
+    "frame": {
+      "label": "Frame beams",
+      "fn": "Carry deck loads to the columns.",
+      "material": "Channels, I-beams",
+      "coating": "Hot-dip zinc or paint",
+      "text": "Primary and secondary beams support the grating."
+    },
+    "grating": {
+      "label": "Grating deck",
+      "fn": "Anti-slip walking surface.",
+      "material": "Welded steel grating",
+      "coating": "Hot-dip zinc",
+      "text": "Grating does not collect water or snow."
+    },
+    "railing": {
+      "label": "Railings",
+      "fn": "Protect people from falling.",
+      "material": "Tube, flat bar",
+      "coating": "Hot-dip zinc or paint",
+      "text": "1.1 m high with knee rail and toe board."
+    },
+    "stairs": {
+      "label": "Stair",
+      "fn": "Safe access to the platform.",
+      "material": "Channel stringers, grating treads",
+      "coating": "Hot-dip zinc",
+      "text": "Slope and riser height comply with codes."
+    },
+    "bracing": {
+      "label": "Bracing",
+      "fn": "Provides longitudinal frame stiffness.",
+      "material": "Tube or angle",
+      "coating": "Hot-dip zinc",
+      "text": "X-bracing takes horizontal loads."
+    },
+    "arches": {
+      "label": "Arches",
+      "fn": "Transfer roof loads to supports.",
+      "material": "Bent tube",
+      "coating": "Paint",
+      "text": "Parabolic arches reduce bending moments."
+    },
+    "purlins": {
+      "label": "Purlins",
+      "fn": "Tie the arches together.",
+      "material": "Tube",
+      "coating": "Paint",
+      "text": "Purlins support the cladding panels."
+    },
+    "gridshell": {
+      "label": "Gridshell net",
+      "fn": "Increases spatial stiffness of the shell.",
+      "material": "Tube",
+      "coating": "Paint",
+      "text": "The diagonal grid turns the shell into a single spatial system."
+    },
+    "deck": {
+      "label": "Bridge deck",
+      "fn": "Base of the walking surface.",
+      "material": "Orthotropic plate or concrete",
+      "coating": "Waterproofing, anti-slip surfacing",
+      "text": "The deck bears on cross beams."
+    },
+    "piers": {
+      "label": "Piers",
+      "fn": "Support the span.",
+      "material": "Tubular columns, cap beam",
+      "coating": "Hot-dip zinc or paint",
+      "text": "Piers provide the required clearance below."
+    },
+    "hangers": {
+      "label": "Hangers",
+      "fn": "Suspend the deck from the arch.",
+      "material": "Steel rods",
+      "coating": "Hot-dip zinc",
+      "text": "Hangers spread load evenly into the arch."
+    },
+    "crossBeams": {
+      "label": "Cross beams",
+      "fn": "Transfer deck loads to the main trusses.",
+      "material": "I-beam",
+      "coating": "Hot-dip zinc or paint",
+      "text": "One cross beam per panel."
+    },
+    "bracket": {
+      "label": "Bracket arm",
+      "fn": "Holds the luminaire at the required outreach and tilt.",
+      "material": "Bent tube",
+      "coating": "Hot-dip zinc, RAL paint optional",
+      "text": "Outreach and tilt are matched to road width."
+    },
+    "luminaire": {
+      "label": "LED luminaire",
+      "fn": "Lights the road or area.",
+      "material": "Aluminium housing, LED module",
+      "coating": "Powder coat",
+      "text": "The luminaire ships separately; a mounting adapter is included."
+    },
+    "mastSection": {
+      "label": "Section",
+      "fn": "Builds up the pole height.",
+      "material": "Polygonal or round tube",
+      "coating": "Hot-dip zinc",
+      "text": "Sections are joined by slip joints or flanges."
+    },
+    "crown": {
+      "label": "Lamp crown",
+      "fn": "Holds floodlights for large areas.",
+      "material": "Ring frame, LED floodlights",
+      "coating": "Hot-dip zinc",
+      "text": "The crown can be made lowerable for maintenance."
+    },
+    "signals": {
+      "label": "Signals / signs",
+      "fn": "Traffic control devices.",
+      "material": "Housing, LED sections, sign panel",
+      "coating": "Powder coat",
+      "text": "Brackets are bolted to the gantry truss."
+    },
+    "topFitting": {
+      "label": "Top fitting",
+      "fn": "Mounts a lightning rod or equipment.",
+      "material": "Tube, bracket",
+      "coating": "Hot-dip zinc",
+      "text": "A luminaire, antenna or lightning rod is mounted on top."
+    }
+  },
+  "viewer": {
+    "toolbar": "3D view controls",
+    "explode": "Explode",
+    "assemble": "Assemble",
+    "explodeLevel": "Explode level",
+    "hotspots": "Parts (hotspots)",
+    "measure": "Dimension lines",
+    "material": "Material",
+    "galvanized": "Hot-dip zinc",
+    "paint": "Paint",
+    "raw": "Raw steel",
+    "ralLabel": "Choose RAL color",
+    "drawing": "Technical drawing",
+    "downloadSvg": "Download SVG",
+    "downloadPng": "Download PNG",
+    "reset": "Reset view",
+    "autorotate": "Auto-rotate",
+    "twoFinger": "Use two fingers to rotate",
+    "loading": "Generating model",
+    "a11yTable": "Model parameters (text alternative)",
+    "partFunction": "Function",
+    "partMaterial": "Material",
+    "partCoating": "Coating",
+    "keyboard": "Keys: + / − — zoom, F — fullscreen, E — explode, M — dimensions, H — parts, R — reset, D — drawing. Right mouse button — pan",
+    "canvasLabel": "3D model of {{name}}. Drag to rotate, scroll to zoom.",
+    "partOpen": "About {{name}}",
+    "drawingTitle": "General view (elevation)",
+    "drawingSheet": "TECHNICAL DRAWING",
+    "drawingScale": "Scale: fit to sheet",
+    "drawingNote": "Sample drawing — generated automatically. Request shop drawings for production.",
+    "drag": "DRAG",
+    "noWebgl": "Your browser does not support WebGL — the parameter table is shown below.",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit fullscreen"
+  },
+  "home": {
+    "hero": {
+      "label": "01 / ENERGY NEW STROY",
+      "title": "STRENGTH BUILT FROM STEEL.",
+      "sub": "Steel structures · Transmission towers 35–750 kV · Lighting poles",
+      "lead": "From design, cutting, welding and hot-dip galvanizing to complete delivery with fasteners — one manufacturer.",
+      "ctaCatalog": "View catalog",
+      "ctaRequest": "Send technical inquiry",
+      "layer2Label": "SECTION BY SECTION",
+      "layer2": "Every tower is assembled from bolted sections — easy to transport and erect.",
+      "layer3Label": "PRECISION",
+      "layer3": "Every member is marked per shop drawing and inspected.",
+      "scroll": "Scroll"
+    },
+    "stats": {
+      "label": "02 / IN NUMBERS",
+      "experience": "Years of experience",
+      "tonnage": "Tonnes of steel per year",
+      "projects": "Completed projects",
+      "models": "Models in catalog"
+    },
+    "categories": {
+      "label": "03 / CATALOG",
+      "title": "Five product lines. One standard.",
+      "lead": "Standard designs, exact parameters and made-to-order manufacturing for every line."
+    },
+    "voltage": {
+      "label": "04 / VOLTAGE",
+      "title": "From 35 to 750 kV",
+      "lead": "Pick a voltage class — tower height, crossarm width and insulator count morph accordingly.",
+      "selector": "Voltage class",
+      "human": "Person 1.8 m",
+      "building": "9-storey building ~30 m",
+      "typicalH": "Typical H",
+      "typicalL": "Typical L",
+      "typicalMass": "Typical mass",
+      "discs": "Insulator discs",
+      "open": "Open model",
+      "notes": {
+        "35": "Light towers for distribution networks and mountain areas. Single or double circuit.",
+        "110": "The backbone of regional grids: suspension, angle-tension and crossing towers.",
+        "220": "Inter-system lines; often double-circuit 'barrel' towers.",
+        "330": "Trunk lines: horizontal phase arrangement, 2-conductor bundles.",
+        "500": "Self-supporting 'goblet' and portal towers, V-strings, 3-conductor bundles.",
+        "750": "Extra-high voltage: portal and three-column towers, 4–5 conductor bundles."
+      }
+    },
+    "configurator": {
+      "label": "05 / CONFIGURATOR",
+      "title": "Find a transmission tower",
+      "lead": "Filter matching models, inspect them in 3D and add them to your inquiry.",
+      "filters": "Filters",
+      "voltage": "Voltage",
+      "circuits": "Circuits",
+      "type": "Type",
+      "icing": "Ice region",
+      "wind": "Wind region",
+      "any": "Any",
+      "empty": "No models match these filters. Relax the filters or request made-to-order manufacturing.",
+      "selected": "Selected model",
+      "openProduct": "Product page"
+    },
+    "process": {
+      "label": "06 / PROCESS",
+      "title": "From drawing to site",
+      "steps": [
+        {
+          "title": "Design",
+          "text": "Design and shop drawings, load calculations and bill of materials based on a standard design or your spec."
+        },
+        {
+          "title": "Cutting",
+          "text": "CNC cutting of sections and plate, drilling and marking."
+        },
+        {
+          "title": "Welding",
+          "text": "Assembly and welding by certified welders with weld quality control."
+        },
+        {
+          "title": "Hot-dip galvanizing",
+          "text": "Hot-dip zinc coating per GOST 9.307 — long-term corrosion protection. Paint systems on request."
+        },
+        {
+          "title": "Inspection & delivery",
+          "text": "Geometry and coating thickness checks, complete packing with fasteners and delivery to site."
+        }
+      ]
+    },
+    "projects": {
+      "label": "07 / PROJECTS",
+      "title": "Sites",
+      "lead": "Real photographs will be added soon.",
+      "frame": "Frame",
+      "all": "All projects"
+    },
+    "trust": {
+      "label": "08 / TRUST",
+      "title": "Standards and coatings",
+      "standards": "Standards and certificates",
+      "partners": "Partners",
+      "partner": "Partner",
+      "cert": "Certificate",
+      "coatingTitle": "Coating options",
+      "hot": {
+        "title": "Hot-dip galvanizing",
+        "text": "Immersion in molten zinc (GOST 9.307): 80–120 µm layer, protects hidden cavities, service life up to 50 years."
+      },
+      "paint": {
+        "title": "Paint system",
+        "text": "Primer + enamel system in any RAL color; for urban environments and decorative structures."
+      }
+    },
+    "cta": {
+      "label": "09 / INQUIRY",
+      "title": "Need a tower for your project?",
+      "lead": "Send your specification or standard design number — our engineers will prepare a quotation. Items outside the catalog are made to order."
+    }
+  },
+  "form": {
+    "title": "Technical inquiry",
+    "name": "Name",
+    "namePh": "Your name",
+    "company": "Company",
+    "companyPh": "Company name (optional)",
+    "phone": "Phone",
+    "phonePh": "+998 90 123 45 67",
+    "product": "Product or voltage",
+    "productPh": "Select",
+    "productOther": "Other / made to order",
+    "message": "Message",
+    "messagePh": "Quantity, deadline, site location, technical requirements…",
+    "file": "Specification (TZ)",
+    "fileHint": "PDF, DWG, DOCX, XLSX or ZIP, up to 20 MB",
+    "fileChoose": "Choose file",
+    "fileRemove": "Remove file",
+    "requestItems": "Products in your inquiry list",
+    "submit": "Send inquiry",
+    "sending": "Sending…",
+    "successTitle": "Inquiry received",
+    "successText": "Thank you! Our engineers will contact you during business hours.",
+    "another": "New inquiry",
+    "privacy": "By submitting you agree to the processing of your data to handle the inquiry.",
+    "errors": {
+      "name": "Enter your name (at least 2 letters).",
+      "phone": "Enter the full number, e.g. +998 90 123 45 67.",
+      "product": "Select a product or voltage class.",
+      "message": "Message must not exceed 2000 characters.",
+      "fileSize": "File size must not exceed 20 MB.",
+      "fileType": "Allowed formats: PDF, DWG, DOCX, XLSX, ZIP."
+    }
+  },
+  "catalog": {
+    "label": "CATALOG",
+    "title": "Catalog",
+    "lead": "Filter by parameters, inspect in 3D, compare and add to your inquiry.",
+    "search": "Search",
+    "searchPh": "Designation or name, e.g. ПС110-5",
+    "filters": "Filters",
+    "showFilters": "Show filters",
+    "hideFilters": "Hide filters",
+    "height": "Height H, m",
+    "mass": "Mass, kg",
+    "view": "View",
+    "grid": "Grid",
+    "list": "List",
+    "emptyTitle": "No matching models",
+    "emptyText": "Change the filters or send a made-to-order inquiry.",
+    "min": "min",
+    "max": "max",
+    "allCategories": "All categories"
+  },
+  "product": {
+    "breadcrumbs": "Breadcrumbs",
+    "specTitle": "Technical parameters",
+    "description": "Description",
+    "coatings": "Coating options",
+    "similar": "Similar models",
+    "downloadDrawing": "Download technical drawing",
+    "autoLep": "{{marking}} — {{type}} tower for {{voltage}} kV, circuits: {{circuits}}. The lattice steel structure is assembled from bolted sections, hot-dip galvanized and delivered complete with fasteners.",
+    "autoGeneric": "{{marking}} — {{type}} ({{category}}). Made to drawings or a standard design; coating — hot-dip zinc or paint, delivered complete with fasteners.",
+    "customNote": "Made-to-order manufacturing is available for parameters not listed in the catalog.",
+    "notFound": "Product not found"
+  },
+  "company": {
+    "label": "COMPANY",
+    "title": "Engineering in steel",
+    "lead": "ENERGY NEW STROY (ENERGIYA NEW STROY LLC) is a manufacturer of steel structures and transmission towers in Uzbekistan. One team controls the full cycle from design to delivery on site.",
+    "capTitle": "Production capabilities",
+    "caps": [
+      {
+        "k": "TODO_REPLACE",
+        "v": "Production area, m²"
+      },
+      {
+        "k": "TODO_REPLACE",
+        "v": "Annual capacity, t"
+      },
+      {
+        "k": "GOST 9.307",
+        "v": "Hot-dip galvanizing"
+      },
+      {
+        "k": "CNC",
+        "v": "Cutting and drilling"
+      }
+    ],
+    "dirTitle": "Product lines",
+    "valuesTitle": "Values",
+    "values": [
+      {
+        "title": "Precision",
+        "text": "Every member is marked per drawing and dimensionally inspected."
+      },
+      {
+        "title": "Accountability",
+        "text": "Deadlines and quality are the key terms of every contract."
+      },
+      {
+        "title": "Transparency",
+        "text": "Clients can inspect any stage of production."
+      },
+      {
+        "title": "Longevity",
+        "text": "Hot-dip galvanizing lasts for decades."
+      }
+    ],
+    "teamTitle": "Team",
+    "teamMember": "Specialist",
+    "teamRole": "Position — TODO_REPLACE",
+    "certTitle": "Certificates",
+    "certItem": "Certificate — TODO_REPLACE"
+  },
+  "projectsPage": {
+    "label": "PROJECTS",
+    "title": "Projects",
+    "lead": "Filter by category. Real photographs and site data will be added later.",
+    "item": "Project {{n}}",
+    "placeholder": "Site name — TODO_REPLACE",
+    "location": "Location — TODO_REPLACE",
+    "year": "Year — TODO_REPLACE"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Get in touch",
+    "lead": "Send an inquiry or call us. A quotation is usually ready within 1–3 business days.",
+    "details": "Company details",
+    "hours": "Working hours",
+    "hoursValue": "Monday–Saturday: 09:00–18:00",
+    "map": "Map (static marker)",
+    "mapPin": "Production site — TODO_REPLACE"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Tower not found",
+    "text": "Nothing has been built at this address. The link may be outdated or mistyped.",
+    "home": "Back to home",
+    "catalog": "Go to catalog"
+  },
+  "drawer": {
+    "title": "Inquiry list",
+    "empty": "The list is empty",
+    "emptyText": "Add models from the catalog — the inquiry form will be pre-filled.",
+    "qty": "Quantity",
+    "decrease": "Decrease",
+    "increase": "Increase",
+    "send": "Send inquiry",
+    "toCatalog": "Go to catalog",
+    "count_one": "{{count}} item",
+    "count_other": "{{count}} items"
+  },
+  "compare": {
+    "title": "Compare models",
+    "empty": "Select 2–3 models to compare.",
+    "diffHint": "Differing values are highlighted in amber.",
+    "open": "Compare ({{count}})",
+    "parameter": "Parameter"
+  },
+  "palette": {
+    "label": "Command palette",
+    "placeholder": "Search pages or models…",
+    "pages": "Pages",
+    "models": "Models",
+    "empty": "Nothing found",
+    "hint": "↑↓ select · Enter open · Esc close"
+  },
+  "toast": {
+    "added": "Added to inquiry",
+    "removed": "Removed from inquiry",
+    "compareAdded": "Added to comparison",
+    "compareRemoved": "Removed from comparison",
+    "compareFull": "You can compare up to 3 models",
+    "sent": "Inquiry sent",
+    "drawing": "Drawing downloaded"
+  },
+  "preloader": {
+    "skip": "Skip",
+    "loading": "Loading"
+  },
+  "dev": {
+    "title": "3D generator gallery",
+    "lead": "Internal test page: all generators with explode, hotspot, dimension and material controls."
+  }
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dev/
+Disallow: /ru/dev/
+Disallow: /en/dev/
+
+Sitemap: https://energynewstroy.uz/sitemap.xml
