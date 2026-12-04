@@ -51,7 +51,7 @@ export function ProductCard({ product: p, view = 'grid' }: { product: Product; v
           isList ? 'w-[112px] border-r sm:w-[240px]' : 'w-[112px] border-r sm:aspect-[4/3] sm:w-auto sm:border-r-0 sm:border-b',
         )}
       >
-        <div className="bg-blueprint absolute inset-0 p-[10%]">
+        <div className={clsx('absolute inset-0 p-[10%] transition-opacity duration-300', live && 'sm:opacity-0')}>
           <BlueprintSketch params={p.generatorParams} />
         </div>
         {live && (
