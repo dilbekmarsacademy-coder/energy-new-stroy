@@ -105,7 +105,6 @@ export function ProductScene({
     <div
       ref={wrap}
       className={clsx('relative h-full w-full', className)}
-      data-cursor={mode === 'card' ? undefined : 'drag'}
       role="img"
       aria-label={label}
       onPointerDown={onPointerDown}

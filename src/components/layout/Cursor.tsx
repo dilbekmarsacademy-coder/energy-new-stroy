@@ -1,16 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
 import { gsap } from 'gsap'
 import { useIsTouch, useReducedMotion } from '@/hooks/useMedia'
 
-/** Kichik nuqta + hover'da kengayuvchi halqa; 3D ustida "DRAG". Touch qurilmalarda o'chadi. */
+/** Kichik nuqta + hover'da kengayuvchi halqa. Touch qurilmalarda o'chadi. */
 export function Cursor() {
   const touch = useIsTouch()
   const reduced = useReducedMotion()
-  const { t } = useTranslation()
   const dot = useRef<HTMLDivElement>(null)
   const ring = useRef<HTMLDivElement>(null)
-  const [state, setState] = useState<'default' | 'hover' | 'drag'>('default')
+  const [state, setState] = useState<'default' | 'hover'>('default')
   const [visible, setVisible] = useState(false)
   const enabled = !touch && !reduced
 
@@ -30,8 +28,7 @@ export function Cursor() {
       ry(e.clientY)
       const el = e.target as HTMLElement | null
       if (!el?.closest) return
-      if (el.closest('[data-cursor="drag"]') && !el.closest('button,a,input,[role="toolbar"]')) setState('drag')
-      else if (el.closest('a,button,[role="button"],input,select,textarea,label,summary')) setState('hover')
+      if (el.closest('a,button,[role="button"],input,select,textarea,label,summary')) setState('hover')
       else setState('default')
     }
     const leave = () => setVisible(false)
@@ -52,14 +49,11 @@ export function Cursor() {
         <div
           className="grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border transition-all duration-500 ease-[var(--ease-out)]"
           style={{
-            width: state === 'drag' ? 72 : state === 'hover' ? 52 : 30,
-            height: state === 'drag' ? 72 : state === 'hover' ? 52 : 30,
-            borderColor: state === 'default' ? 'rgb(var(--text-rgb) / 0.35)' : state === 'hover' ? 'rgba(255,178,36,0.8)' : 'rgba(47,140,255,0.9)',
-            background: state === 'drag' ? 'rgba(47,140,255,0.12)' : 'transparent',
+            width: state === 'hover' ? 52 : 30,
+            height: state === 'hover' ? 52 : 30,
+            borderColor: state === 'hover' ? 'rgba(255,178,36,0.8)' : 'rgb(var(--text-rgb) / 0.35)',
           }}
-        >
-          {state === 'drag' && <span className="t-label text-[9px] text-text">{t('viewer.drag')}</span>}
-        </div>
+        />
       </div>
     </div>
   )
